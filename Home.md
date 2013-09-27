@@ -27,5 +27,5 @@ Use this wiki to put your own snippet in the [[User Snippets|UserSnippets]] page
 
 ## Kivy Projects, Talks, and Tutorials
 
-* [[List of Kivy Projects|ListOfKivyProjects]]
+* [[List of Kivy Projects|ListOfKivyApps]]
 * [[Talks and Tutorials|TalksAndTutorials]]
