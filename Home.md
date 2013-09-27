@@ -23,7 +23,8 @@ Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core
 
 * [[Snippet template]]
 
-## Kivy Projects, Talks, and Tutorials
+## Moar Kivy Resources
 
 * [[List of Kivy Projects]]
 * [[Talks and Tutorials]]
+* [[Blogs with a lot of Kivy Content]]
