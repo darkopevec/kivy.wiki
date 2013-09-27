@@ -3,7 +3,7 @@ Put your snippet here :
 * [[Debugging widget sizes]]
 * [[Simple slider with value in label]]
 * [[A draggable scrollbar using a slider]]
-* [[Button(s) in Settings panel]]
+* [[Buttons in Settings panel]]
 * [[Scollable Options in Settings panel]]
 * [[Data-driven variables with kivy properties]]
 * [[Accordion ListView]]
