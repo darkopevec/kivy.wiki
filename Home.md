@@ -23,7 +23,6 @@ Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core
 ## Documentation
 
 * [[Snippet template]]
-* [[Markup Summary]]
 
 ## Kivy Projects, Talks, and Tutorials
 
