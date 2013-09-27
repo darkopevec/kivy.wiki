@@ -1,31 +1,31 @@
 ## Welcome !
 
-Use this wiki to put your own snippet in the [[User Snippets|UserSnippets]] page. Once a core developper have been approved the method / snippet, it will appear on the front page.
+Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core developper have been approved the method / snippet, it will appear on the front page.
 
 ## Snippets
 
-* [[Updating widget content from a items list|UpdatingWidgetContentFromAItemsList]]
-* [[Delayed Work using Clock|DelayedWorkUsingClock]]
-* [[Control alpha of all the children|ControlAlphaOfAllTheChildren]]
-* [[Editable Label|EditableLabel]]
-* [[Contextual Menus|ContextualMenus]]
-* [[Menu on long touch|MenuOnLongTouch]]
-* [[Viewport with fixed resolution autofit to window|ViewportWithFixedResolutionAutofitToWindow]]
-* [[Scaler for Retina screen|ScalerForRetinaScreen]]
-* [[Editable ComboBox|EditableCombobox]]
-* [[Linking ScreenManager to a different Widget|LinkingScreenmanagerToADifferentWidget]]
-* [[Embedding a Carousel inside a TabbedPanel|EmbeddingACarouselInsideATabbedpanel]]
-* [[Sample Gestures|SampleGestures]]
+* [[Updating widget content from a items list]]
+* [[Delayed Work using Clock]]
+* [[Control alpha of all the children]]
+* [[Editable Label]]
+* [[Contextual Menus]]
+* [[Menu on long touch]]
+* [[Viewport with fixed resolution autofit to window]]
+* [[Scaler for Retina screen]]
+* [[Editable ComboBox]]
+* [[Linking ScreenManager to a different Widget]]
+* [[Embedding a Carousel inside a TabbedPanel]]
+* [[Sample Gestures]]
 
 
-* [[User Snippets|UserSnippets]]
+* [[User Snippets]]
 
 ## Documentation
 
-* [[Snippet template|SnippetTemplate]]
-* [[Markup Summary|MarkupSummary]]
+* [[Snippet template]]
+* [[Markup Summary]]
 
 ## Kivy Projects, Talks, and Tutorials
 
-* [[List of Kivy Projects|ListOfKivyApps]]
-* [[Talks and Tutorials|TalksAndTutorials]]
+* [[List of Kivy Projects]]
+* [[Talks and Tutorials]]
