@@ -1,60 +1,60 @@
 ## From Kivy's Application Gallery
 
-**[[Http://kivy.org/#gallery|the Gallery]]**
+**[[The Gallery|http://kivy.org/#gallery]]**
 
-* [[Http:*www.particlepanda.com/|particle Panda]] by [[Http:*www.chaosbuffalolabs.com/|chaos Buffalo Labs]]
-* [[Http://www.multitouchmusic.com/software-2/yeco/|yeco]] by Graham Comerford
-* [[Http:*showgen.com/|processcraft]] by [[Http:*showgen.com/|showgen Ltd]]
+* [[Particle Panda|http://www.particlepanda.com/]] by [[Chaos Buffalo Labs|http://www.chaosbuffalolabs.com/]]
+* [[Yeco|http://www.multitouchmusic.com/software-2/yeco/]] by Graham Comerford
+* [[Processcraft|http://showgen.com/]] by [[Showgen Ltd|http://showgen.com/]]
 * TicTacTouch by Dominique Burnand and Livio Conzett
-* [[Http:*fresklabs.com/projects/bargenius|bargenius]] by [[Http:*fresk.co/|fresk interactive]]
-* [[Http:*github.com/tito/kaleidoscope/|kaleidoscope]] by [[Http:*erasme.org/|erasme]]
-* [[Http://github.com/grmcom/touchlive/|touch Live]] by Graham Comerford
-* [[Https:*github.com/stocyr/icarustouch|icarus Touch]] by Cyril Stoller from [[Http:*www.liquidrain.net/|liquid Rain]]
-* [[Http:*thenobooth.com/|the noBOOTH]] by [[Http:*fresk.co/|fresk interactive]]
-* [[Https:*github.com/theoo/planewhite|plane White]] by [[Http:*www.complex.ch/|complex IT]] and [[Http://carinaow.com/|carina Ow]] 
+* [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
+* [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
+* [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
+* [[Icarus Touch|https:*github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
+* [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
+* [[Plane White|https:*github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 
 ## From Kivy's First Programming Contest 
 
-**[[Http://kivy.org/#contest|kivy's Programming Contest]]**
+**[[Kivy's Programming Contest|http://kivy.org/#contest]]**
 
-* 1st Place: [[Http://github.com/stocyr/deflectouch/|deflectouch]] by Cyril Stoller
-* 2nd Place: [[Http://github.com/zogg/fishlife|fishlife]] by Zogg
-* 3rd Place: [[Http://github.com/niavlys/memorykivy/|memorykivy]] by Niavlys
+* 1st Place: [[Deflectouch|http://github.com/stocyr/deflectouch/]] by Cyril Stoller
+* 2nd Place: [[Fishlife|http://github.com/zogg/fishlife]] by Zogg
+* 3rd Place: [[Memorykivy|http://github.com/niavlys/memorykivy/]] by Niavlys
 
 ## Kivy Apps on Google Play
 
-* [[Http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels|flat Jewels]]
-* [[Http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer|fantasy Math Hammer]]
-* [[Http://play.google.com/store/apps/details?id=com.showgen.processcraft|process Craft]]
-* [[Http://play.google.com/store/apps/details?id=com.hipipal.qpyplus|qpython]]
-* [[Http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha|mathsys]]
-* [[Http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth|groundtruth]]
-* [[Http://play.google.com/store/apps/details?id=org.linuks.norbert|norbert]]
-* [[Https://play.google.com/store/apps/details?id=com.revolunet.memorobots|memo Roots]]
-* [[Https://play.google.com/store/apps/details?id=tap.first.dilemma|dilemma]]
-* [[Https://play.google.com/store/apps/details?id=tap.first.cc|collective Consciousness]]
-* [[Https://play.google.com/store/apps/details?id=net.mechanicalcat.match3|match 3]]
-* [[Https://play.google.com/store/apps/details?id=com.motaj.exnscf|exn Scientific Calculator]]
-* [[Https://play.google.com/store/apps/details?id=com.motaj.mwcf|exn Molecular Weight Calc]]
-* [[Https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion|project Motion Boston]]
-* [[Https://play.google.com/store/apps/details?id=com.timecontrol.jl|time Control Chess Clock]]
-* [[Https://play.google.com/store/apps/details?id=net.clusterbleep.saythis|say This]] Text to speech app
-* [[Https:*play.google.com/store/apps/details?id=net.inclem.nogo|nogo]] Goban for game of [[Http:*en.wikipedia.org/wiki/go_game|go]]
+* [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
+* [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
+* [[Process Craft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
+* [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
+* [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
+* [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]
+* [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
+* [[Memo Roots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
+* [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]
+* [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]
+* [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]
+* [[Exn Scientific Calculator|https://play.google.com/store/apps/details?id=com.motaj.exnscf]]
+* [[Exn Molecular Weight Calc|https://play.google.com/store/apps/details?id=com.motaj.mwcf]]
+* [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
+* [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
+* [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]] Text to speech app
+* [[Nogo|https:*play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 
 ## More Software Created Using Kivy
 
-* [[Http://devocite.com/?page_id=49|table AtomineralTouch]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
-* [[Http://devocite.com/?page_id=406|museotouch]]: open source software for browsing a museum collection
-* [[Http://devocite.com/?page_id=51|salle Interactive Handicap]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
-* A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Http://curie.fr/en/fondation/curie-museum|curie Museum]] in Paris.
-* [[Http:*rentouch.ch|rentouch]] is using Kivy in some of [[Http:*rentouch.ch/index.php?id=148|their software products]].
-* [[Http://www.orca-remote.org|orca Open Remote Control Application]]: A configurable remote control to control your home theater
+* [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
+* [[Museotouch|http://devocite.com/?page_id=406]]: open source software for browsing a museum collection
+* [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
+* A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
+* [[Rentouch|http://rentouch.ch]] is using Kivy in some of [[Their software products|http://rentouch.ch/index.php?id=148]].
+* [[Orca Open Remote Control Application|http://www.orca-remote.org]]: A configurable remote control to control your home theater
 
 
 ## Videos of more Kivy Projects we found on YouTube
 
-* [[Http://www.youtube.com/watch?v=eaxhsergzualkb|kivy + mac book pro]]
-* [[Http://www.youtube.com/watch?v=ytf-khueftg|kivy Clock]]
-* [[Http://www.youtube.com/watch?v=uguxdy9er9c|kivy Maps by relet]]
-* [[Http://www.youtube.com/watch?v=i2sxf-nyzx4|touch Continuum by Stocyr]]
-* [[Http://www.youtube.com/watch?v=vtvf1cef_te|kivy OpenGL console controlling MBED via MQTT]]
+* [[Kivy + mac book pro|http://www.youtube.com/watch?v=eaxhsergzualkb]]
+* [[Kivy Clock|http://www.youtube.com/watch?v=ytf-khueftg]]
+* [[Kivy Maps by relet|http://www.youtube.com/watch?v=uguxdy9er9c]]
+* [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=i2sxf-nyzx4]]
+* [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vtvf1cef_te]]
