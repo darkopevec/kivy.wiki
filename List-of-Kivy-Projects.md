@@ -9,9 +9,9 @@
 * [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
 * [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
 * [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
-* [[Icarus Touch|https:*github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
+* [[Icarus Touch|https://github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
 * [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
-* [[Plane White|https:*github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
+* [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 
 ## From Kivy's First Programming Contest 
 
@@ -39,7 +39,7 @@
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]] Text to speech app
-* [[Nogo|https:*play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
+* [[Nogo|https://play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 
 ## More Software Created Using Kivy
 
