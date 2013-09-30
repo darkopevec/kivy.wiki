@@ -1,6 +1,6 @@
 ## Welcome !
 
-Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core developper have been approved the method / snippet, it will appear on the front page.
+Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core developer has approved the method or snippet, it will appear on the front page.
 
 ## Snippets
 
