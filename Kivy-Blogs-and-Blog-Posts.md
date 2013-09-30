@@ -3,6 +3,7 @@
 * [Kivy Planet](http://kivy.org/planet/) - the official Kivy blog
 * [Dusty's Diverse Domain](http://archlinux.me/dusty/tag/kivy/) - Dusty's Kivy tutorial and blog posts
 * [that doesn't make any sense](http://robertour.com/category/kivy/) - Kivy posts from Roberto Ulloa, author of ["Kivy: Interactive Applications in Python"](http://www.packtpub.com/kivy-interactive-applications-in-python/book)
+* [Kivy Tag on Bookie](https://bmark.us/recent/kivy)
 
 # Individual Blog Posts
 
