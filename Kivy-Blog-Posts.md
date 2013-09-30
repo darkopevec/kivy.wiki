@@ -1,1 +1,9 @@
-2013-06-28 :: [[Installing Kivy on a RaspberryPi]]
+# Kivy Blogs
+
+* [Kivy Planet](http://kivy.org/planet/) - the official Kivy blog
+* [Dusty's Diverse Domain](http://archlinux.me/dusty/tag/kivy/) - Dusty's Kivy tutorial and blog posts
+* [that doesn't make any sense](http://robertour.com/category/kivy/) - Kivy posts from Roberto Ulloa, author of ["Kivy: Interactive Applications in Python"](http://www.packtpub.com/kivy-interactive-applications-in-python/book)
+
+# Individual Blog Posts
+
+* 2013-06-28 [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
