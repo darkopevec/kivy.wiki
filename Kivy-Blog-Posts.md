@@ -6,4 +6,4 @@
 
 # Individual Blog Posts
 
-* 2013-06-28 [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
+* 2013-06-28 :: [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
