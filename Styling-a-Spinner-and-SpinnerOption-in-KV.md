@@ -5,7 +5,7 @@
 
 Creating a styled Spinner and matching SpinnerOption, including custom padding, font size, font color, background color, and pressed color. This snippet also demonstrates #:set for file-wide variables.
 
-The trickiest part is merging your color with the default button color (rgb 88,88,88) to get the desired color in the app. The formula for determining the Kivy color value based on your color is: (<my_color>+88)/255. So a red value of 80 becomes 0.659.
+The trickiest part is merging your color with the default button color (rgb 88,88,88) to get the desired color in the app. The formula for determining the Kivy color value based on your color is: ([my_color]+88)/255. So a red value of 80 becomes 0.659.
 
 The default pressed image is a blue (rgb 50,154,206) which is much harder to merge with your color to get the right color. So the second trick is setting the background image for the pressed spinner and options to the normal spinner and option background images.
 
