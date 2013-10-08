@@ -1,8 +1,8 @@
 ## Kivy Video Tutorials
 
-* [[Http://www.youtube.com/watch?v=s2sfqfgdu1k|kivy interactive sandbox by tshirtman]]
-* [[Http://www.youtube.com/watch?v=fc1gzxrwy_a|tutorial by Zogg]]
-* [[Http://www.youtube.com/watch?v=s2sfqfgdu1k|tutorial by Ernesto Rico]]
+* [kivy interactive sandbox](http://www.youtube.com/watch?v=S2sFqFGDu1k) by tshirtman
+* [tutorial by](http://www.youtube.com/watch?v=fc1GZXRWy_A) by Zogg
+* [tutorial(link missing)] by Ernesto Rico
 * [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge
 * [talks given](http://kivy.org/#aboutus) by the Kivy Team
 * [tutorial](Http://pyvideo.org/video/2259/kivy-creating-desktop-and-mobile-apps-with-pyth) by brousch at PyOhio 2013
