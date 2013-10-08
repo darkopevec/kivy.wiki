@@ -3,14 +3,14 @@
 * [[Http://www.youtube.com/watch?v=s2sfqfgdu1k|kivy interactive sandbox by tshirtman]]
 * [[Http://www.youtube.com/watch?v=fc1gzxrwy_a|tutorial by Zogg]]
 * [[Http://www.youtube.com/watch?v=s2sfqfgdu1k|tutorial by Ernesto Rico]]
-* [[Http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4|tutorial by Jorge]]
-* [[Http://kivy.org/#aboutus|talks given by the Kivy Team]]
-* [[Http://pyvideo.org/video/2259/kivy-creating-desktop-and-mobile-apps-with-pyth|tutorial by brousch at PyOhio 2013]]
+* [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge
+* [talks given](http://kivy.org/#aboutus) by the Kivy Team
+* [tutorial](Http://pyvideo.org/video/2259/kivy-creating-desktop-and-mobile-apps-with-pyth) by brousch at PyOhio 2013
 
 ## More Kivy Talks
 
-* [[Https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python|programming Mobile Apps with Python]] by Andreas Schreiber for EuroPython 2012
-* [[Http:*www.youtube.com/watch?v=3gzzbsklfms&feature=youtu.be|an Introduction to Kivy: The KV Language and Common Mistakes]] by Jacob Kovac for Utah Python August 2013 Meeting. ([[Https:*github.com/kovak/kivyexamples|github of presentation code]])
+* [programming Mobile Apps with Python](https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python) by Andreas Schreiber for EuroPython 2012
+* [An Introduction to Kivy: The KV Language and Common Mistakes](http://www.youtube.com/watch?v=3gzZbsKlFMs) by Jacob Kovac for Utah Python August 2013 Meeting. ([github of presentation code](https://github.com/Kovak/KivyExamples))
 
 Don't hesitate to add to the list by clicking the edit button at the bottom
 
