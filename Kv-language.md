@@ -1,1 +1,1 @@
-*[[on_touch on current widget]]
+[[on_touch on current widget]]
