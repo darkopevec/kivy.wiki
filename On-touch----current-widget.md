@@ -1,0 +1,1 @@
+on_touch_down: if self.collide_point(*args[1].pos): _screen_manager.current = 'screen1'
