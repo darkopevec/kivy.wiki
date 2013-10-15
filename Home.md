@@ -16,7 +16,6 @@ Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core
 * [[Linking ScreenManager to a different Widget]]
 * [[Embedding a Carousel inside a TabbedPanel]]
 * [[Sample Gestures]]
-
 * [[User Snippets]]
 
 ## Documentation
