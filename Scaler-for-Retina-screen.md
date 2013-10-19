@@ -117,3 +117,5 @@ class Scaler(Widget):
 
 ##Comments
 Add your comments here ...
+
+Is this relevant anymore now that kivy includes kivy.metrics? - Winston Oct 2013
