@@ -30,7 +30,7 @@
 * [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
 * [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
-* [[Memo Roots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
+* [[Memo Robots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
 * [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]
 * [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]
 * [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]
