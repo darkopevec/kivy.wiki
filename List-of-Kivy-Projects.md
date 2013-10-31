@@ -54,8 +54,8 @@
 
 ## Videos of more Kivy Projects we found on YouTube
 
-* [[Kivy + mac book pro|http://www.youtube.com/watch?v=eaxhsergzualkb]]
+* [[Kivy + mac book pro|http://www.youtube.com/watch?v=eAXHSerGZUA&hd=1]]
 * [[Kivy Clock|http://www.youtube.com/watch?v=ytf-khueftg]]
 * [[Kivy Maps by relet|http://www.youtube.com/watch?v=uguxdy9er9c]]
-* [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=i2sxf-nyzx4]]
-* [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vtvf1cef_te]]
+* [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=0eBt0mtcZBo]]
+* [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vTvf1cEf_TE&hd=1]]
