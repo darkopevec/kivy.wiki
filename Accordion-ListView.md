@@ -4,6 +4,7 @@ A ListView for Accordion Items.
 
 * *author: Noob Saibot*
 * *kivy: >= 1.7.1*
+* *Work in Progress
 
 ## Usage
 
