@@ -4,4 +4,4 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 
 ## Widgets
 
-- ModalView.background / background_color inconsistency: the background_color doesn't control the background image. -> background_color should be linked to background, and introduce window_color for the color of the window layer.
+- `ModalView.background` / `ModelView.background_color` inconsistency: the `background_color` doesn't control the `background` image. -> `background_color` should be linked to `background`, and introduce `window_color` for the color of the window layer.
