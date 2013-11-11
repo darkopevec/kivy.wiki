@@ -27,3 +27,4 @@ Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core
 * [[List of Kivy Projects]] - Projects that were created using Kivy
 * [[Talks and Tutorials]]
 * [[Kivy Blogs and Blog Posts]] - Blog posts about Kivy by Kivy users from around the world
+* [[Setting Up Kivy with various popular IDE]]
