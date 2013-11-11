@@ -1,1 +1,1 @@
-[[How to use Python Tools for Visual Studio to develop and run Kivy Applications]]
+[[How to use Python Tools for Visual Studio to develop and run Kivy Applications|http://www.ocularsoftware.com/2013/11/how-to-use-python-tools-for-visual-studio-to-develop-and-run-kivy-applications/]]
