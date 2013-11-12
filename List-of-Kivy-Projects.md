@@ -41,6 +41,7 @@
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]] Text to speech app
 * [[Nogo|https://play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]] A timer for immersion coffee systems like the Clever Drip
+* [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]] Reversi Othello game
 
 ## More Software Created Using Kivy
 
