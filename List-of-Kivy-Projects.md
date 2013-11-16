@@ -39,9 +39,10 @@
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]] Text to speech app
-* [[Nogo|https://play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
+* [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]] A timer for immersion coffee systems like the Clever Drip
 * [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]] Reversi Othello game
+* [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
 
 ## More Software Created Using Kivy
 
