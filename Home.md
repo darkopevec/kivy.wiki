@@ -28,4 +28,4 @@ Use this wiki to put your own snippet in the [[User Snippets]] page. Once a core
 * [[Talks and Tutorials]]
 * [[Kivy Blogs and Blog Posts]] - Blog posts about Kivy by Kivy users from around the world
 * [[Setting Up Kivy with various popular IDE]]
-* [Profiling your kivy application](https://github.com/chaosbuffalolabs/kivy-profilers)]
+* [Profiling your kivy application](https://github.com/chaosbuffalolabs/kivy-profilers)
