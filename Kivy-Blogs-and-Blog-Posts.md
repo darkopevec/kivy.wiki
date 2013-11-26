@@ -6,4 +6,5 @@
 
 # Individual Blog Posts
 
+* 2013-11-25 :: [Kivy 101: How to Use BoxLayouts](http://www.blog.pythonlibrary.org/2013/11/25/kivy-101-how-to-use-boxlayouts/)
 * 2013-06-28 :: [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
