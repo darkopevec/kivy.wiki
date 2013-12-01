@@ -6,6 +6,7 @@
 * [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge
 * [talks given](http://kivy.org/#aboutus) by the Kivy Team
 * [tutorial](Http://pyvideo.org/video/2259/kivy-creating-desktop-and-mobile-apps-with-pyth) by brousch at PyOhio 2013
+* [Kivy crash course](https://www.youtube.com/watch?v=F7UKmK9eQLY) by Alexander Taylor (inclement), first in (hopefully) a series of youtube video tutorials.
 
 ## More Kivy Talks
 
