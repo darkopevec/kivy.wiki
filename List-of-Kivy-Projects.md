@@ -25,7 +25,7 @@
 
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
-* [[Process Craft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
+* [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
 * [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
 * [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
 * [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]
@@ -45,6 +45,7 @@
 * [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
 
 ## Kivy Apps in the Apple App Store
+* [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 
 ## More Software Created Using Kivy
 
