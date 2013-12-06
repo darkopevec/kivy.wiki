@@ -44,6 +44,8 @@
 * [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]] Reversi Othello game
 * [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
 
+## Kivy Apps in the Apple App Store
+
 ## More Software Created Using Kivy
 
 * [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
