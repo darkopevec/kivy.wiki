@@ -6,3 +6,5 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 
 - `ModalView.background` / `ModelView.background_color` inconsistency: the `background_color` doesn't control the `background` image.
   - `background_color` should be linked to `background`, and introduce `window_color` for the color of the window layer.
+- TextInput::
+    - do_cursor_movements, do_* events need to be moved to normal events without `do_ preceding them.
