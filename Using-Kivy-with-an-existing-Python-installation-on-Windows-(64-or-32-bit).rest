@@ -4,7 +4,8 @@ For this example we'll assume you have Python installed in ``C:\dev\python27``:
 
 #.  You need a MinGW installation. You can use the MinGW directory included
     in the kivy distribution or download a fresh MinGW. If you're compiling for 64
-    bit you'll need to the download the 64 bit MinGW (see below for how to setup a 64 bit mingw).
+    bit you'll need to the download the 64 bit MinGW (`see here for how to setup a 64 bit mingw
+    <https://github.com/kivy/kivy/wiki/Creating-a-64-bit-development-environment-with-MinGW-on-Windows>`_).
 #.  If you want to use gstreamer, copy it from the kivy distribution directory.
 #.  Get the kivy.bat file from the kivy distribution, or alternatively set the
     path and other environmental variables as in the kivy.bat file in order to have
