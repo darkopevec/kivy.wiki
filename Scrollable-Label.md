@@ -7,7 +7,7 @@ A simple example of how to create a Label-like widget that automatically wraps i
 
 ## Usage
 
-The implementation is very simple, and only lets the user set the text of the ScrollableLabel. You would simply create the widget normallay as follows (or the equivalent in kv).
+The implementation is very simple, and only lets the user set the text of the ScrollableLabel. You would simply create the widget normally as follows (or the equivalent in kv).
 
 ```
 some_label = ScrollableLabel(text='some long .... ... ... ... long .... . .. .... .. . text!')
