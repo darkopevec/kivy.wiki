@@ -1,7 +1,7 @@
 ## Summary
 
 * *author: Alexander Taylor*
-* *kivy: >= 1.7.2*
+* *kivy: >= 1.7.2 (and probably earlier, not tested)*
 
 A simple example of how to create a Label-like widget that automatically wraps its text and becomes user-scrollable if the text exceeds the widget's height.
 
