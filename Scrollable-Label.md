@@ -10,7 +10,6 @@ A simple example of how to create a Label-like widget that automatically wraps i
 The implementation is very simple, and only lets the user set the text of the ScrollableLabel. You would simply create the widget normallay as follows (or the equivalent in kv).
 
 ```
-#!python
 some_label = ScrollableLabel(text='some long .... ... ... ... long .... . .. .... .. . text!')
 ```
 Since the ScrollableLabel is really a ScrollView, you can set all the normal ScrollView properties if you like. You could also make simple modifications to the example to let you set the label's font_size, color etc easily by just copying what I did to pass its text through.
@@ -21,7 +20,6 @@ The code file below defines a full example App as well as just the ScrollableLab
 
 #### file.py
 ```
-#!python
 from kivy.app import App
 from kivy.uix.label import Label
 from kivy.uix.scrollview import ScrollView
