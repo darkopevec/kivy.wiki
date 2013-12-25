@@ -43,6 +43,8 @@
 * [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]] A timer for immersion coffee systems like the Clever Drip
 * [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]] Reversi Othello game
 * [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
+* [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]] Asteroid remake game
+
 
 ## Kivy Apps in the Apple App Store
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
