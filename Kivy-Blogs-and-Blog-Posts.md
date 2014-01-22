@@ -11,5 +11,7 @@
 
 * 2014-01-22 :: [Starting to Use Kivy : Developing "Letter of Heroes", An Android Alphabet Teaching Aid for Kids Part 2 of 2](http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1347_starting_to_use_kivy__developing_letter_of_heroes_an_android_alphabet_teaching_aid_for_kids_part_2_of_2.html)
 * 2014-01-21 :: [Starting to Use Kivy : Developing "Letter of Heroes", An Android Alphabet Teaching Aid Application for Kids - Part 1 of 2](http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1346_starting_to_use_kivy__developing_letter_of_heroes_an_android_alphabet_teaching_aid_application_for_kids-part_1_of_2.html)
+* 2013-12-17 :: [eBook Review: Kivy – Interactive Applications in Python](http://www.blog.pythonlibrary.org/2013/12/17/ebook-review-kivy-interactive-applications-python/)
 * 2013-11-25 :: [Kivy 101: How to Use BoxLayouts](http://www.blog.pythonlibrary.org/2013/11/25/kivy-101-how-to-use-boxlayouts/)
+* 2013-11-18 :: [How to Set up Wing IDE for Kivy on Windows](http://www.blog.pythonlibrary.org/2013/11/18/how-to-set-up-wing-ide-for-kivy-on-windows/)
 * 2013-06-28 :: [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
