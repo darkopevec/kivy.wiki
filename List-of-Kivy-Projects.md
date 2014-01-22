@@ -45,6 +45,7 @@
 * [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
 * [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]] Asteroid remake game
 * [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]] A Lotto Checker for South African Lotto players
+* [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]] An educational tool to help master basic mathematical skills.
 
 ## Kivy Apps in the Apple App Store
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
