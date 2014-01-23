@@ -14,4 +14,6 @@
 * 2013-12-17 :: [eBook Review: Kivy – Interactive Applications in Python](http://www.blog.pythonlibrary.org/2013/12/17/ebook-review-kivy-interactive-applications-python/)
 * 2013-11-25 :: [Kivy 101: How to Use BoxLayouts](http://www.blog.pythonlibrary.org/2013/11/25/kivy-101-how-to-use-boxlayouts/)
 * 2013-11-18 :: [How to Set up Wing IDE for Kivy on Windows](http://www.blog.pythonlibrary.org/2013/11/18/how-to-set-up-wing-ide-for-kivy-on-windows/)
+* 2013-10-11 :: [How to use Python Tools for Visual Studio to develop and run Kivy Applications](http://www.ocularsoftware.com/2013/11/how-to-use-python-tools-for-visual-studio-to-develop-and-run-kivy-applications/)
 * 2013-06-28 :: [Installing Kivy on a Raspberry Pi](http://wonderfulcode.tumblr.com/post/54102854344/kivy-on-raspberry-pi)
+* 2012-11-23 :: [How to use PyDev to develop and run Kivy Applications (on Windows)](http://www.ocularsoftware.com/2012/11/how-to-use-pydev-to-develop-and-run-kivy-applications-on-windows/)
