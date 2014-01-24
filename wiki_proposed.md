@@ -4,20 +4,20 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 # Getting started
 
-The Kivy Website: For the official documentation, latest downloads and user guides.
-Talk and Tutorials: Introductory videos and learning material.
-Setting up Kivy with various popular IDE's
+* [The Kivy Website](https://kivy.org): For the official documentation, latest downloads and user guides.
+* [[Talks and Tutorials]]: Introductory videos and learning material.
+* [[Setting up Kivy with various popular IDE's]]
 
 # Code
 
-Snippets : Collection of useful code snippets for common tasks. (point to what's on existing wiki home)
-Kivy Blogs and Blog Posts - Blog posts about Kivy by Kivy users from around the world
-Profiling your Kivy application - Learn to optimize and tweak you Kivy app
-The Kivy Garden: A collection of  kivy widgets from he community (https://github.com/kivy-garden/)
+* [[Snippets]]: Collection of useful code snippets for common tasks. (point to what's on existing wiki home)
+* [[Kivy Blogs and Blog Posts]]: Blog posts about Kivy by Kivy users from around the world
+* [[Profiling your Kivy application]]: Learn to optimize and tweak you Kivy app
+* [The Kivy Garden](https://github.com/kivy-garden/): A collection of Kivy widgets from the community
 
 # Gaming
 
-KivEnt: an Entity Based Game Engine for Kivy by Kovak (https://github.com/Kovak/KivEnt)
+* [KivEnt](https://github.com/Kovak/KivEnt): an Entity Based Game Engine for Kivy by Kovak ()
 
 # Mobiles
 
