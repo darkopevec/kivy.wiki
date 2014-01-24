@@ -17,7 +17,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 # Gaming
 
-* [KivEnt](https://github.com/Kovak/KivEnt): an Entity Based Game Engine for Kivy by Kovak ()
+* [KivEnt](https://github.com/Kovak/KivEnt): an Entity Based Game Engine for Kivy by Kovak
 
 # Mobiles
 
