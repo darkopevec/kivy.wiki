@@ -28,7 +28,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 # Getting help
 
-At Kivy, we love code and coders, so we want to help you. Feel free to ask questions, make comments or join us for a chat. All we ask is that you be nice, and follow our code of conduct (link to Kovaks draft - link somewhere it irc botbot log)
+At Kivy, we love code and coders, so we want to help you. Feel free to ask questions, make comments or join us for a chat. All we ask is that you be nice, and follow our ["asking for help guidelines"](https://github.com/kivy/kivy/wiki/Code-of-Conduct).
 
 * [The Kivy Users Forum](https://groups.google.com/forum/#!forum/kivy-users): Questions and answers for everyone 
 * [The Kivy Developers Forum](https://groups.google.com/forum/#!forum/kivy-dev): For devs wanting to discuss the Kivy framework development 
