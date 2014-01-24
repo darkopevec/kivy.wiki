@@ -24,7 +24,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 * [Plyer](https://github.com/kivy/plyer): a platform-independant api to use features commonly found on various platforms, notably mobile ones ()
 * [Pyjnius](https://github.com/kivy/pyjnius): a Python module to access Java class as Python class, using JNI.
 * [Pyobjus](https://github.com/kivy/pyobjus): a Python module to access Objective-C class as Python class, using Objective-C runtime reflection
-* [Knappdor on github](https://github.com/knappador?tab=repositories): For Facebook/Twitter on Android, native Android dialogs an Toast, billing examples and more 
+* [Knappdor on github](https://github.com/knappador?tab=repositories): For Facebook/Twitter on Android, native Android dialogs and Toast, billing examples and more 
 
 # Getting help
 
