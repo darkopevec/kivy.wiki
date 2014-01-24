@@ -6,7 +6,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 * [The Kivy Website](https://kivy.org): For the official documentation, latest downloads and user guides.
 * [[Talks and Tutorials]]: Introductory videos and learning material.
-* [[Setting up Kivy with various popular IDE's]]
+* [[Setting up Kivy with various popular IDE's]]: Setting up your Kivy development environment
 
 # Code
 
