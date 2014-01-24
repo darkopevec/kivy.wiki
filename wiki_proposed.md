@@ -30,14 +30,14 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 At Kivy, we love code and coders, so we want to help you. Feel free to ask questions, make comments or join us for a chat. All we ask is that you be nice, and follow our code of conduct (link to Kovaks draft - link somewhere it irc botbot log)
 
-The Kivy Users Forum: Questions and answers for everyone (https://groups.google.com/forum/#!forum/kivy-users)
-The Kivy Developers Forum: For devs wanting to discuss the Kivy framework development (https://groups.google.com/forum/#!forum/kivy-dev)
-IRC: Join us at #Kivy on irc.freenode.net
+* [The Kivy Users Forum](https://groups.google.com/forum/#!forum/kivy-users): Questions and answers for everyone 
+* [The Kivy Developers Forum](https://groups.google.com/forum/#!forum/kivy-dev): For devs wanting to discuss the Kivy framework development 
+* IRC: Join us at #Kivy on irc.freenode.net
 
 # Miscellaneous
 
-List of Kivy Projects - Projects that were created using Kivy
-Kivy Artwork - A small collection of Kivy Logo's and wallpapers. (https://github.com/Zen-CODE/kivybits/tree/master/Artwork)
+* [[List of Kivy Projects]]: Projects that were created using Kivy
+* [Kivy Artwork](https://github.com/Zen-CODE/kivybits/tree/master/Artwork) - A small collection of Kivy Logo's and wallpapers.
 
 # Lastly
 
