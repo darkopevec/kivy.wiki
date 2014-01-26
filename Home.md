@@ -40,6 +40,12 @@ At Kivy, we love code and coders, so we want to help you. Feel free to ask quest
 * [[List of Kivy Projects]]: Projects that were created using Kivy
 * [Kivy Artwork](https://github.com/Zen-CODE/kivybits/tree/master/Artwork) - A small collection of Kivy Logo's and wallpapers.
 
+# Development
+
+This part are only internal notes for the devs.
+
+* [[Building Portable Package]]
+
 # Lastly
 
 The information here is not exhaustive but provides a brief overview of the Kivy landscape. If you know of any other good resources that should be added, please let us know! Oh, and enjoy Kivy!
