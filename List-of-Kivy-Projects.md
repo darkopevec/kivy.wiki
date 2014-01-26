@@ -46,6 +46,7 @@
 * [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]] Asteroid remake game
 * [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]] A Lotto Checker for South African Lotto players
 * [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]] An educational tool to help master basic mathematical skills.
+* [[Lebanese Payroll Calculator|https://play.google.com/store/apps/details?id=l.l.l.l]]
 
 ## Kivy Apps in the Apple App Store
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
