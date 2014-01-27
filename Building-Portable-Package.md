@@ -1,6 +1,3 @@
-# Building Portable Package
-
-
 ## OSX from Lion / 10.7 (current)
 
 * `brew install SDL SDL_image SDL_ttf SDL_mixer gstreamer gst-plugins-{base,good,bad,ugly}`
