@@ -46,6 +46,7 @@ At Kivy, we love code and coders, so we want to help you. Feel free to ask quest
 This part are only internal notes for the devs.
 
 * [[Building Portable Package]]
+* [[Release Checklist]]
 
 # Lastly
 
