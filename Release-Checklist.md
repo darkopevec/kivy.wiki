@@ -1,0 +1,42 @@
+Before doing any tagging, a pre-packaging is required. Ie, do the packaging at least once, and test them, before tagging the branch.
+
+# Tag
+
+1. `git reset --hard`
+1. Edit `kivy/__init__.py`, remove the `-dev` part in `__version__`
+1. Commit with `git commit -am 'bump to $VERSION'
+1. Tag the release: `git tag $VERSION`
+1. Edit `kivy/__init__.py`, and edit `__version__ = "$NEXTVERSION-dev"`
+1. Commit with `git commit -am 'bump to $NEXTVERSION-dev`
+1. Push everything: `git push --tags origin master`
+
+# Packaging
+
+## Linux (source package)
+
+1. Create a source package: `python setup.py sdist`
+1. Upload to Pypi (ONLY AFTER TAGGING): `python setup.py sdist upload`
+1. Edit the Pypi description for the latest uploaded package, and remove the website link. If you don't, easy_install might not find the Kivy package for the right platform.
+
+## Windows
+
+1. Dowload the `portable-deps-win32.zip`
+1. Start a `kivy.bat` shell for Python 2.7
+1. Update dependencies: cython, plyer, kivy-garden, docutils, pygments, requests
+1. Go into `kivy`
+1. `git reset --hard`
+1. `git clean -dxf`
+1. `git fetch`
+1. `git checkout $VERSION`
+1. `python setup.py build_portable --deps-url file:\\\c:\Users\tito\Desktop\portable-deps-win32.zip`
+1. Copy the generated package `Kivy-VERSION-py2.7-win32.zip` to the Google drive
+1. Update dependencies: cython, plyer, kivy-garden, docutils, pygments, requests
+1. Start a `kivy.bat` shell for Python 3.3
+1. Go into `kivy`
+1. `git reset --hard`
+1. `git clean -dxf`
+1. `git fetch`
+1. `git checkout $VERSION`
+1. `python setup.py build_portable --deps-url file:\\\c:\Users\tito\Desktop\portable-deps-win32.zip`
+1. Copy the generated package `Kivy-VERSION-py3.3-win32.zip` to the Google drive
+
