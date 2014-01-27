@@ -1,4 +1,10 @@
-## OSX from Lion / 10.7 (current)
+# Windows
+
+
+
+# OSX
+
+## Lion / 10.7 (works, from 10.7 to 10.9)
 
 * `brew install SDL SDL_image SDL_ttf SDL_mixer gstreamer gst-plugins-{base,good,bad,ugly}`
 * Clone pygame, `./configure`, edit `Setup` to uncomment `scrap.c` compilation, and do `make`
@@ -30,7 +36,7 @@ Last steps:
 
 Done.
 
-## OSX from Mavericks / 10.9 (doesn't work at the moment)
+## Mavericks / 10.9 (doesn't work at the moment)
 
 If you compile by default everything on Maverick (10.9), it will not work on previous OSX. Right now, the minimum to target is Lion (10.7). To be able to compile Python extension from 10.9 to 10.7, we need to be able to use `MACOSX_DEPLOYMENT_TARGET`, but by default, Python itself prevent it.
 
