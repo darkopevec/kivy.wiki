@@ -7,8 +7,10 @@ _All thoses notes are written partially during the building process. It doesn't 
 1. Download Python 3.3, x86 MSI Installer. Install for all users, without documentations / Tk / test suites. Don't register the extensions.
 1. Create `Python33/Lib/distutils/distutils.cfg` with:
 
+    ```
     [build]
     compiler=mingw32
+    ```
 
 1. Install `pip` (Latest get-pip.py install setuptools as well)
 1. `pip install docutils pygments`
