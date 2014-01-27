@@ -1,6 +1,15 @@
+_All thoses notes are written partially during the building process. It doesn't work from scratch, as most of work has been done prior thoses new portable package. This documentation are not for the end-users. Only for tito._
+
 # Windows
 
+## Python 3.3
 
+1. Download Python 3.3, x86 MSI Installer. Install for all users, without documentations / Tk / test suites. Don't register the extensions.
+1. Install `pip` (Latest get-pip.py install setuptools as well)
+1. `pip install docutils pygments`
+1. Ensure that you have gcc working
+1. `pip install cython`
+1. `pyp install pywin32`
 
 # OSX
 
