@@ -11,7 +11,7 @@ _All thoses notes are written partially during the building process. It doesn't 
     [build]
     compiler=mingw32
     ```
-
+1. Download `msvcr100.dll`, and put it inte `Python33/libs`
 1. Install `pip` (Latest get-pip.py install setuptools as well)
 1. `pip install docutils pygments`
 1. Ensure that you have gcc working
