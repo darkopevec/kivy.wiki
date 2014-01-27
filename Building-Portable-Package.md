@@ -16,7 +16,7 @@ _All thoses notes are written partially during the building process. It doesn't 
 1. `pip install docutils pygments`
 1. Ensure that you have gcc working
 1. `pip install cython`
-1. `pyp install pywin32`
+1. Download `pywin32-xxx.win32-py3.3.exe`, and `easy_install ...`
 
 # OSX
 
