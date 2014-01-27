@@ -17,6 +17,7 @@ _All thoses notes are written partially during the building process. It doesn't 
 1. Ensure that you have gcc working
 1. `pip install cython`
 1. Download `pywin32-xxx.win32-py3.3.exe`, and `easy_install ...`
+1. `pip install 
 
 # OSX
 
