@@ -1,6 +1,39 @@
 # Building Portable Package
 
-## OSX
+
+## OSX from Lion / 10.7 (current)
+
+* `brew install SDL SDL_image SDL_ttf SDL_mixer gstreamer gst-plugins-{base,good,bad,ugly}`
+* Clone pygame, `./configure`, edit `Setup` to uncomment `scrap.c` compilation, and do `make`
+* Install `pip` and then `pip install pygments docutils`
+* Clone and compile kivy with `make`
+
+Go into the `Kivy.app/Contents/Resources` and:
+
+1. Copy the kivy directory into the current one
+2. Remove all informations about .git, docs, examples, build
+3. Copy all your `/usr/local/lib/` base libraries (`libSDL-1.2.0.dylib`, etc, it's hard to do the complete list, you must test)
+4. Execute `python build_lib_directory.py`
+
+Don't hesitate to edit the `build_lib_directory.py` in order to fix paths.
+At this point, try to use `./script` and do some checks such as:
+
+* `import pygame; pygame.init()` > it should not crash
+* `import pygame; print pygame.get_extended()` > must return 1. If 0, it means pygame has not been compiled with png/jpeg support, you need to fix it
+* `import pygame.scrap` > should work, otherwise you missed to compile scrap module for pygame
+* `./script kivy/examples/widgets/videoplayer.py` > should work. If not, `GST_DEBUG=*:5` is your only friend. Ensure that a `registry.bin` is created at the same directory as `./script`.
+* Test with `DYLD_PRINT_LIBRARIES=1`, ensure it doesn't use `/usr/local/lib` libraries (sometimes, a few gmodule/gio/gstreamer is loaded from it, but if you remove it, it still works.)
+* Test the showcase as well: `./script kivy/examples/demo/showcase/main.py`
+
+Last steps:
+
+1. Create a directory with the name `portable-deps-osx.zip`
+1. Copy the `Kivy.app` in it
+1. Copy the README.txt
+
+Done.
+
+## OSX from Mavericks / 10.9 (doesn't work at the moment)
 
 If you compile by default everything on Maverick (10.9), it will not work on previous OSX. Right now, the minimum to target is Lion (10.7). To be able to compile Python extension from 10.9 to 10.7, we need to be able to use `MACOSX_DEPLOYMENT_TARGET`, but by default, Python itself prevent it.
 
@@ -29,3 +62,7 @@ Go into the `Kivy.app/Contents/Resources` and:
 6. Ensure that our `kivy/graphics/transformations.so` doesn't reference `___sincos_stret`: `grep ___sincos_stret kivy/graphics/transformations.so`
 
 Next, play with the `./script` file. Use `DYLD_PRINT_LIBRARIES=1 ./script /path/to/demo/main.py` and check that no `/usr/local` is used: everything should be self-contained, except the System frameworks.
+
+Remaining Issues:
+
+* Illegal Hardware Instruction when executing binaries on 10.7, compiled from 10.9. It seems that we need to pass --macosx-min-version=10.7, but it's not possible to pass custom CFLAGS with brew, without editing the Formula. Which is a pain. Mostly, SDL, SDL_image, SDL_ttf have been recompiled on 10.7, and was working.
