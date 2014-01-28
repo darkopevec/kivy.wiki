@@ -1,11 +1,10 @@
-
 # General
 
 Setting up an IDE to use Kivy generally involves pointing it to the appropriate interpreter and possibly configuring some environment variables.
 
 If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work. If you are using the Windows portable package, you will need to add the following to your environment variables.
 
-Replacing "C:\kivy" with you path to your kivy package
+Replacing "C:\kivy" with your path to your kivy package
 * GST_REGISTRY = c:\kivy\gstreamer\registry.bin
 * GST_PLUGIN_PATH = c:\kivy\gstreamer\lib\gstreamer-0.10
 * PATH = c:\kivy;c:\kivy\Python;c:\kivy\gstreamer\bin;c:\kivy\MinGW\bin;%PATH%
