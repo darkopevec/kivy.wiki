@@ -8,3 +8,6 @@ This page is not a wishlist for new features of kivy, it's here to document API 
   - `background_color` should be linked to `background`, and introduce `window_color` for the color of the window layer.
 - TextInput::
     - do_cursor_movements, do_* events need to be moved to normal events without `do_ preceding them.
+## Kv lang
+
+- Currently uses `hasattr(f, 'bind')` to check if it should create a binding, so other widgets with a bind method (including fbo) cause a crash. Could be `isinstance(f, EventDispatcher)` instead, or maybe some other solution to not bring in EventDispatcher.
