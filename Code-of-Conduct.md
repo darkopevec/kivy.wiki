@@ -21,16 +21,16 @@ Builder.load_string(kv)
  
  
 class Test(BoxLayout):
-def __init__(self, **kwargs):
-super(Test, self).__init__(**kwargs)
+    def __init__(self, **kwargs):
+        super(Test, self).__init__(**kwargs)
  
  
 class TestApp(App):
-def build(self):
-return Test()
+    def build(self):
+        return Test()
  
 if __name__ == '__main__':
-TestApp().run()
+    TestApp().run()
 ```
 
 3. If your code does need some type of resource (perhaps you are having issues with loading an image or something), make sure to include that. If we can't run your examples and see the problem, it will be much harder to help. Make sure to distribute this in an easy way so that people can quickly take a look.
