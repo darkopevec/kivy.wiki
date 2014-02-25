@@ -69,3 +69,4 @@
 * [[Kivy Clock|http://www.youtube.com/watch?v=ytf-khueftg]]
 * [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=0eBt0mtcZBo]]
 * [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vTvf1cEf_TE&hd=1]]
+* [[Alexander Taylor's Kivy Crash Courses|http://www.youtube.com/user/kivycrashcourse/videos]]
