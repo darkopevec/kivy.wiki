@@ -47,9 +47,9 @@
 * [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]] A Lotto Checker for South African Lotto players
 * [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]] An educational tool to help master basic mathematical skills.
 * [[Lebanese Payroll Calculator|https://play.google.com/store/apps/details?id=l.l.l.l]]
-* [[Pyco by Raihan Kibria|https://play.google.com/store/apps/details?id=org.rkibria.pyco]]
-* [[RuinRaier by Raihan Kibria|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]]
-* [[Artillerist by Raihan Kibria|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]]
+* [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
+* [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
+* [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
 
 ## Kivy Apps in the Apple App Store
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
