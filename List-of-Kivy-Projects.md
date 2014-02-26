@@ -64,6 +64,7 @@
 * A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
 * [[Rentouch|http://rentouch.ch]] is using Kivy in some of [[Their software products|http://rentouch.ch/index.php?id=148]].
 * [[Orca Open Remote Control Application|http://www.orca-remote.org]]: A configurable remote control to control your home theater
+* [[Electro•pocalypse|http://stratolab.com/electropocalypse/]]: A puzzle game about electricity
 
 
 ## Videos of more Kivy Projects we found on YouTube
