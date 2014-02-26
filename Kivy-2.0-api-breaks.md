@@ -9,6 +9,10 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 - TextInput::
     - do_cursor_movements, do_* events need to be moved to normal events without `do_ preceding them.
 
+## Canvas
+
+- `indexof` method might be better named just `index`, consistent with the normal list.
+
 ## Kv lang
 
 - Currently uses `hasattr(f, 'bind')` to check if it should create a binding, so other objects with a bind method (including Fbo) cause a crash. Could be `isinstance(f, EventDispatcher)` instead, or maybe some other solution to not bring in EventDispatcher.
