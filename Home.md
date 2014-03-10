@@ -10,7 +10,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 # Code
 
-* [[Snippets]]: Collection of useful code snippets for common tasks. (point to what's on existing wiki home)
+* [[Snippets]]: Collection of useful code snippets for common tasks.
 * [[Kivy Blogs and Blog Posts]]: Blog posts about Kivy by Kivy users from around the world
 * [Profiling your Kivy application](https://github.com/chaosbuffalolabs/kivy-profilers): Learn to optimize and tweak you Kivy app
 * [The Kivy Garden](https://github.com/kivy-garden/): A collection of Kivy widgets from the community
