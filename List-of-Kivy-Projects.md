@@ -23,6 +23,7 @@
 
 ## Kivy Apps on Google Play
 
+* [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
