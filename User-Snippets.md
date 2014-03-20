@@ -9,6 +9,5 @@ Put your snippet here :
 * [[Accordion ListView]]
 * [[Dragable Widget]]
 * [[Styling a Spinner and SpinnerOption in KV]]
-* [[KV Language]]
 * [[Pyjnius Vibrator Example]]
 * [[Creating a Release APK]]
