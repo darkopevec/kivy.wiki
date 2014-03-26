@@ -54,6 +54,7 @@
 * [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
 * [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
 * [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
+* [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]] Android client for quizzn.com
 
 ## Kivy Apps in the Apple App Store
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
