@@ -24,6 +24,7 @@
 ## Kivy Apps on Google Play
 
 * [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]
+* [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
@@ -53,6 +54,7 @@
 * [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
 
 ## Kivy Apps in the Apple App Store
+* [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
