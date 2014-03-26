@@ -70,6 +70,7 @@
 * [[Rentouch|http://rentouch.ch]] is using Kivy in some of [[Their software products|http://rentouch.ch/index.php?id=148]].
 * [[Orca Open Remote Control Application|http://www.orca-remote.org]]: A configurable remote control to control your home theater
 * [[Electro•pocalypse|http://stratolab.com/electropocalypse/]]: A puzzle game about electricity
+* [[Alamot's Matchstick Puzzles: Free Windows Demo|http://www.mediafire.com/download/wecz0canu537kc9/demo_setup.zip]]
 
 
 ## Videos of more Kivy Projects we found on YouTube
