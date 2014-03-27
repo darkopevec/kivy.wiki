@@ -10,6 +10,8 @@ This page is not a wishlist for new features of kivy, it's here to document API 
     - do_cursor_movements, do_* events need to be moved to normal events without `do_ preceding them.
 - ScreenManager::
     - I (inclement) think ScreenManager.switch_to is badly named, since quite a lot of users don't read or understand the documentation and think it's the obvious way to switch screens when in reality they *don't* want its widget removal behaviour and should just set ScreenManager.current. This would be a breaking change though, so I'll just list it here.
+- Accordion
+    - replace templates with dynamic classes, and break the api for passing templates in
 
 ## Canvas
 
