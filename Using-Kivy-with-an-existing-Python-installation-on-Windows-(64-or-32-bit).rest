@@ -1,5 +1,10 @@
 As an alternative to downloading the kivy distribution zip file, you can
 install the kivy requirements into an existing 32 or 64 bit Python installation.
+
+An unofficial pre-built binary windows installer is available at http://www.lfd.uci.edu/~gohlke/pythonlibs/#kivy
+
+Otherwise, you can follow these instructions to build kivy from source:
+
 For this example we'll assume you have Python installed in ``C:\dev\python27``:
 
 #.  You need a MinGW installation. You can use the MinGW directory included
