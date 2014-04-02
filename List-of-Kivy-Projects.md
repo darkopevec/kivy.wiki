@@ -55,6 +55,7 @@
 * [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
 * [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
 * [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]] Android client for quizzn.com
+* [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]] Android client for quizzn.com
 * [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]] Simple tax estimator for the self-employed
 
 ## Kivy Apps in the Apple App Store
@@ -63,6 +64,7 @@
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
+* [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 
 ## More Software Created Using Kivy
 
