@@ -59,6 +59,7 @@
 * [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]] Simple tax estimator for the self-employed
 
 ## Kivy Apps in the Apple App Store
+* [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
