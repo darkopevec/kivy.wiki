@@ -7,7 +7,7 @@ The first thing I always like to do when using a new framework is load a Tiled .
 ### Prerequisites
 Install [PyTMX](https://github.com/bitcraft/PyTMX). The plan is to create a class that loads images that Kivy can use while leveraging the existing PyTMX code.
 
-# Loading Tiled Maps
+# Loading Tiled Maps ([KivyTiledMap.py](https://gist.github.com/PhoenixWright/10000911))
 The key things that need to be done to override the PyTMX class are:
 * Override loadTileImages() on TiledMap
 * Actually call loadTileImages() before it's time to display them
@@ -22,10 +22,6 @@ And you can easily get the texture in the image via:
 
 `texture = image.texture`
 
-The last thing to do is iterate through the tiles defined in the TMX file and grab the regions of the texture, which can be done via `get_region()`:
+The most important concept is that we want to grab each tile out of the tile set's source image file with that texture's `get_region()` capability:
 
-`tile = texture.get_region(x, y, ts.tilewidth, ts.tileheight)`
-
-tl;dr
-
-[KivyTiledMap.py](https://gist.github.com/PhoenixWright/10000911)
+`tile = texture.get_region(x, y, tileset.tilewidth, tileset.tileheight)`
