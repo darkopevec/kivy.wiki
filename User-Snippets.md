@@ -11,3 +11,4 @@ Put your snippet here :
 * [[Styling a Spinner and SpinnerOption in KV]]
 * [[Pyjnius Vibrator Example]]
 * [[Creating a Release APK]]
+* [[Android style menu app skeleton]]
