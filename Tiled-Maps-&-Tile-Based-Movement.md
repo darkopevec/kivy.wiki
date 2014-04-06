@@ -25,3 +25,5 @@ And you can easily get the texture in the image via:
 The most important concept is that we want to grab each tile out of the tile set's source image file with that texture's `get_region()` capability:
 
 `tile = texture.get_region(x, y, tileset.tilewidth, tileset.tileheight)`
+
+# Displaying Tiled Maps ([TiledGrid.py](https://gist.github.com/PhoenixWright/10000995))
