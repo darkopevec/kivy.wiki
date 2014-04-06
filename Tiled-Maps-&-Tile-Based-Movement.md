@@ -25,4 +25,7 @@ And you can easily get the texture in the image via:
 The last thing to do is iterate through the tiles defined in the TMX file and grab the regions of the texture, which can be done via `get_region()`:
 
 `tile = texture.get_region(x, y, ts.tilewidth, ts.tileheight)`
-tl;dr [KivyTiledMap.py](https://gist.github.com/PhoenixWright/10000911)
+
+tl;dr
+
+[KivyTiledMap.py](https://gist.github.com/PhoenixWright/10000911)
