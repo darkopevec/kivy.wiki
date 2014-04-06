@@ -34,3 +34,4 @@ The best idea I had for displaying Tiled information was, conceptually:
 
 This solution, however, has a couple of problems - it doesn't handle multiple layers, and it doesn't handle disabling the drawing of tiles off the screen. It shouldn't be too bad to extend this class to fit those needs, ideally.
 
+# Creating a Character to Walk Around ([Character.py](https://gist.github.com/PhoenixWright/10012613))
