@@ -27,3 +27,10 @@ The most important concept is that we want to grab each tile out of the tile set
 `tile = texture.get_region(x, y, tileset.tilewidth, tileset.tileheight)`
 
 # Displaying Tiled Maps ([TiledGrid.py](https://gist.github.com/PhoenixWright/10000995))
+The best idea I had for displaying Tiled information was, conceptually:
+* Create a Widget inheriting from GridLayout
+* Load a KivyTiledMap and set the number of rows/columns to the tile map width and height
+* Go through the map and add `from kivy.uix.image import Image` widgets to the grid
+
+This solution, however, has a couple of problems - it doesn't handle multiple layers, and it doesn't handle disabling the drawing of tiles off the screen. It shouldn't be too bad to extend this class to fit those needs, ideally.
+
