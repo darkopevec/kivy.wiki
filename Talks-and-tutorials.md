@@ -10,10 +10,10 @@
 
 ## More Kivy Talks
 
-* [Programming Mobile Apps with Python](https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python) by Andreas Schreiber for EuroPython 2012
+* [Engaging call for help about Kivy in Guido's Keynote](https://www.youtube.com/watch?v=0Ef9GudbxXY&feature=youtu.be&t=11m20s) by Guido Van Rossum for PyCon US 2014
 * [An Introduction to Kivy: The KV Language and Common Mistakes](http://www.youtube.com/watch?v=3gzZbsKlFMs) by Jacob Kovac for Utah Python August 2013 Meeting. ([github of presentation code](https://github.com/Kovak/KivyExamples))
 * [Developing with Kivy and Python](http://www.youtube.com/watch?v=tyuBeNmnKcc) by Andreas Schreiber at DroidCon 2013
-
+* [Programming Mobile Apps with Python](https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python) by Andreas Schreiber for EuroPython 2012
 Don't hesitate to add to the list by clicking the edit button at the bottom
 
 ##
