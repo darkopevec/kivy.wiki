@@ -2,7 +2,28 @@
 
 Setting up an IDE to use Kivy generally involves pointing it to the appropriate interpreter and possibly configuring some environment variables.
 
-If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work. If you are using the Windows portable package, you will need to add the following to your environment variables.
+If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work.
+
+
+## Setting up PyCharm (New)
+
+An alternative way of setting up PyCharm with the [pre-packaged Kivy Python interpreter](http://kivy.org/#download) involves configuring two different project interpreters once and then using them for Kivy projects. One is the bootstrapper, which will run the Kivy application and one is the project interpreter, which takes care of autocompletion etc. for the project.
+
+ - Unpack the Kivy package into a folder.
+ - Create a symbolic link for "kivy.bat" pointing to "python.bat" in the same directory.
+ - Add 2 new Python interpreters in PyCharm.
+  - Bootstrapper: Choose the earlier created "python.bat" from the Kivy package folder.
+  - Project Interpreter: Choose the "python.exe" from the Python subdirectory in the Kivy package folder.
+ - For the project interpreter click on the paths-tab and add the path to the "kivy" directory directly contained in the Kivy package folder.
+ - Save all settings and ignore warnings about "Invalid output format". ([Screenshot](http://i.imgur.com/YGtQEfr.png))
+ - Make sure that the project interpreter is set to our earlier created configuration.
+ - Create a new run configuration and set the Python interpreter to our earlier created bootstrapper. ([Screenshot](http://i.imgur.com/NUaCkxh.png))
+ - Simply run the configuration to execute your script. (Screenshot [1](http://i.imgur.com/uPjKxZw.png), [2](http://i.imgur.com/3cXnVqm.png))
+
+
+## Setting up PyCharm (Old)
+
+If you are using the Windows portable package, you will need to add the following to your environment variables.
 
 Replacing "C:\kivy" with your path to your kivy package
 * GST_REGISTRY = c:\kivy\gstreamer\registry.bin
@@ -11,6 +32,7 @@ Replacing "C:\kivy" with your path to your kivy package
 * PYTHONPATH = c:\kivy\kivy;%PYTHONPATH%
 
 In order to get Kivy package auto-complete in the IDE, it is sometimes necessary to copy C:\kivy\kivy\kivy into C:\kivy\Python\Lib\site-packages or make an equivalent symlink/junction. We recommend the latter as it prevents duplication and makes this code easier to update/edit.
+
 
 # Specific
 
