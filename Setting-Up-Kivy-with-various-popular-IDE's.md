@@ -5,12 +5,12 @@ Setting up an IDE to use Kivy generally involves pointing it to the appropriate 
 If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work.
 
 
-## Setting up PyCharm (New)
+## Setting up PyCharm on Windows (New)
 
 An alternative way of setting up PyCharm with the [pre-packaged Kivy Python interpreter](http://kivy.org/#download) involves configuring two different project interpreters once and then using them for Kivy projects. One is the bootstrapper, which will run the Kivy application and one is the project interpreter, which takes care of autocompletion etc. for the project.
 
  - Unpack the Kivy package into a folder.
- - Create a symbolic link for "kivy.bat" pointing to "python.bat" in the same directory.
+ - [Create a symbolic link](http://www.howtogeek.com/howto/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/) for "kivy.bat" pointing to "python.bat" in the same directory (mklink python.bat kivy.bat).
  - Add 2 new Python interpreters in PyCharm.
   - Bootstrapper: Choose the earlier created "python.bat" from the Kivy package folder.
   - Project Interpreter: Choose the "python.exe" from the Python subdirectory in the Kivy package folder.
@@ -21,7 +21,7 @@ An alternative way of setting up PyCharm with the [pre-packaged Kivy Python inte
  - Simply run the configuration to execute your script. (Screenshot [1](http://i.imgur.com/uPjKxZw.png), [2](http://i.imgur.com/3cXnVqm.png))
 
 
-## Setting up PyCharm (Old)
+## Setting up PyCharm on Windows (Old)
 
 If you are using the Windows portable package, you will need to add the following to your environment variables.
 
