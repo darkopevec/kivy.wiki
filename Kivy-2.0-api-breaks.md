@@ -12,6 +12,8 @@ This page is not a wishlist for new features of kivy, it's here to document API 
     - I (inclement) think ScreenManager.switch_to is badly named, since quite a lot of users don't read or understand the documentation and think it's the obvious way to switch screens when in reality they *don't* want its widget removal behaviour and should just set ScreenManager.current. This would be a breaking change though, so I'll just list it here.
 - Accordion
     - replace templates with dynamic classes, and break the api for passing templates in
+- Label
+    - text_size might be more clearly named text_bounding_box or similar. Users often confuse it with font_size.
 
 ## Canvas
 
