@@ -25,4 +25,4 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 
 ## App
 
-- App currently uses /sdcard/appname as the user_data_dir, but this is bad practice and we should really respect android's normal directory system (this is easy with pyjnius). This would probably also let us work better with android's newer multi-user functionality. Finally, I think this would probably let us remove the WRITE_EXTERNAL_STORAGE permission since this is not needed for an app to write to its own directories. `App.name` should return the application name in its intact form, currently 'clsname.lower()' is used.
+- App currently uses /sdcard/appname as the user_data_dir, but this is bad practice and we should really respect android's normal directory system (this is easy with pyjnius). This would probably also let us work better with android's newer multi-user functionality. Finally, I think this would probably let us remove the WRITE_EXTERNAL_STORAGE permission since this is not needed for an app to write to its own directories. `App.name` should return the application name in its intact form, currently `clsname.lower()` is used.
