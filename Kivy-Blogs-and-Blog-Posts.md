@@ -9,6 +9,7 @@
 
 # Individual Blog Posts
 
+* 2014-05-01 :: [eBook Review: Creating Apps in Kivy](http://www.blog.pythonlibrary.org/2014/05/01/ebook-review-creating-apps-in-kivy/)
 * 2014-03-26 :: [Kivy Interactive Sandbox Example](http://joecodeswell.wordpress.com/2014/03/25/kivy-interactive-sandbox-example/)
 * 2014-02-13 :: [Configuring Kivy on PyDev](http://pydev.blogspot.com/2014/02/configuring-kivy-on-pydev.html)
 * 2014-01-22 :: [Starting to Use Kivy : Developing "Letter of Heroes", An Android Alphabet Teaching Aid for Kids Part 2 of 2](http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1347_starting_to_use_kivy__developing_letter_of_heroes_an_android_alphabet_teaching_aid_for_kids_part_2_of_2.html)
