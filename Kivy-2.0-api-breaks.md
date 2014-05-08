@@ -15,6 +15,10 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 - Label:
     - text_size might be more clearly named text_bounding_box or similar. Users often confuse it with font_size.
 
+- Templates:
+    - It would be nice for us to completely nuke templates and all properties related to them which seem to
+      cause confusion (eg. `title_args`)
+
 ## Canvas
 
 - `indexof` method might be better named just `index`, consistent with the normal list.
