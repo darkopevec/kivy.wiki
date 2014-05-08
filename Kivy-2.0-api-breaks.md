@@ -30,3 +30,13 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 ## App
 
 - App currently uses /sdcard/appname as the user_data_dir, but this is bad practice and we should really respect android's normal directory system (this is easy with pyjnius). This would probably also let us work better with android's newer multi-user functionality. Finally, I think this would probably let us remove the WRITE_EXTERNAL_STORAGE permission since this is not needed for an app to write to its own directories. `App.name` should return the application name in its intact form, currently `clsname.lower()` is used.
+
+## Documentation
+- It'd be nice to, in the future, have a concrete deprecation/removal policy. That is, something that  
+  stated that features deprecated in feature x will be removed entirely in version x+5 and that a certain 
+  version y will be considered a long term release such that no new features would be added to it, but bug 
+  fixes would be back-ported.
+  
+  More concretely, we might imagine that version 2.1.0 is a long-term release where by versions 2.1.1-2.1.x 
+  are considered bug-fix only releases. Further, features deprecated in version 2.1.0 would be marked for 
+  removal in version 2.5.0.  
