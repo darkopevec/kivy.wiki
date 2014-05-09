@@ -9,6 +9,7 @@
 
 # Individual Blog Posts
 
+* 2014-05-09 :: [Theming in Kivy](http://programming.oreilly.com/2014/05/theming-in-kivy.html)
 * 2014-05-01 :: [eBook Review: Creating Apps in Kivy](http://www.blog.pythonlibrary.org/2014/05/01/ebook-review-creating-apps-in-kivy/)
 * 2014-03-26 :: [Kivy Interactive Sandbox Example](http://joecodeswell.wordpress.com/2014/03/25/kivy-interactive-sandbox-example/)
 * 2014-02-13 :: [Configuring Kivy on PyDev](http://pydev.blogspot.com/2014/02/configuring-kivy-on-pydev.html)
