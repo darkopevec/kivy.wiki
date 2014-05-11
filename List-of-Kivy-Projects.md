@@ -58,7 +58,7 @@
 * [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]] Android client for quizzn.com
 * [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]] Simple tax estimator for the self-employed
 * [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
-* [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]]A clone of the "numbers" game. A Puzzle type game.
+* [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]] A clone of the "numbers" game. A Puzzle type game.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
