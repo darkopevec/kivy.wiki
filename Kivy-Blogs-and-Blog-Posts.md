@@ -9,6 +9,7 @@
 
 # Individual Blog Posts
 
+* 2014-05-21 :: [[Tutorial] Android development with Python and Kivy – Introduction](http://bytedebugger.wordpress.com/2014/05/21/tutorial-android-development-with-python-and-kivy-introduction/)
 * 2014-05-09 :: [Theming in Kivy](http://programming.oreilly.com/2014/05/theming-in-kivy.html)
 * 2014-05-01 :: [eBook Review: Creating Apps in Kivy](http://www.blog.pythonlibrary.org/2014/05/01/ebook-review-creating-apps-in-kivy/)
 * 2014-03-26 :: [Kivy Interactive Sandbox Example](http://joecodeswell.wordpress.com/2014/03/25/kivy-interactive-sandbox-example/)
