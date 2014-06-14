@@ -44,6 +44,3 @@ class ServiceApp(App):
 if __name__ == '__main__':                                                                      
     ServiceApp().run()
 ```
-
-##Comments
-# Section for user comments
