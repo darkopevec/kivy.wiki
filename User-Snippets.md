@@ -12,3 +12,4 @@ Put your snippet here :
 * [[Pyjnius Vibrator Example]]
 * [[Creating a Release APK]]
 * [[Android style menu app skeleton]]
+* [[Android native embedded browser]]
