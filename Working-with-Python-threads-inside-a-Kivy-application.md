@@ -1,4 +1,4 @@
-OpenGL related operations (widget, canvas, property manipulation etc.) should be done only in the main thread. This example shows us how to use `Clock` or the `mainthread` decorator to perform these actions, and how to use threading signals to stop hanging threads when the app is about to close.
+OpenGL related operations (widget, canvas, property manipulation etc.) should be done only in the main thread. This example shows us how to use `Clock` or the `mainthread` decorator to perform these actions, and how to use threading events to stop hanging threads when the app is about to close.
 
 ```
 from kivy.app import App
