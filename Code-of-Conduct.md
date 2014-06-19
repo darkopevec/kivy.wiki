@@ -6,7 +6,7 @@ When you ask for help, remember that you are asking other busy people around the
 
 2. Try to contain your example following this template. When everything is all in one file it lowers the amount of effort it takes for someone to run your app and find the problem. Ensure your question code (a) runs and (b) contains only code related to your problem. This will ensure the speediest potential answer to your question.
 
-```
+```python
 from kivy.app import App
 from kivy.lang import Builder
 from kivy.uix.boxlayout import BoxLayout
