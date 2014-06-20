@@ -14,7 +14,7 @@ from kivy.uix.boxlayout import BoxLayout
  
 kv = """
 <Test>:
-Button:
+    Button:
 """
  
 Builder.load_string(kv)
