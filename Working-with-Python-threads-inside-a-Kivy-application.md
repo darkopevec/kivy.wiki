@@ -14,7 +14,7 @@ python main.py
 ## Files
 
 #### main.py
-```
+```python
 from kivy.app import App
 from kivy.lang import Builder
 from kivy.factory import Factory
