@@ -2,7 +2,7 @@
 
 When you ask for help, remember that you are asking other busy people around the world to give you free help. If you respect their time, it is far more likely you will find the answer you want. Following these guidelines will reduce the amount of time it takes for someone to look through your code and help you which greatly increases the chances of you getting helped:
 
-1. Have example code or error logs when you ask your question. It is very hard to read minds over the internet. Being specific and to the point will make it easier for someone who knows the answer to help you.
+1. Have example code or error logs when you ask your question. It is very hard to read minds over the internet. Being specific and to the point will make it easier for someone who knows the answer to help you. Do not post large log/code copy & pastes to the channel, instead use a site such as http://pastebin.com or https://gist.github.com.
 
 2. Try to contain your example following this template. When everything is all in one file it lowers the amount of effort it takes for someone to run your app and find the problem. Ensure your question code (a) runs and (b) contains only code related to your problem. This will ensure the speediest potential answer to your question.
 
@@ -37,5 +37,21 @@ if __name__ == '__main__':
 
 4. Please submit code in English. Kivy is an international community and the person helping you could be from almost anywhere in the world. It is much harder to follow the logic of your code in an alternate language.
 
-5. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after answering your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
+5. If your code follows PEP8 you will most likely receive a quicker answer.
+
+6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after answering your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
+
+# Conversation guidelines
+
+1. Be polite and respectful towards other users.
+
+2. Please use English for all your messages.
+
+3. Avoid topics that may make others uncomfortable or that are excessively incendiary. #kivy is a community for learning and troubleshooting. There are other places for discussions on sex, drugs, politics, religion, and anything else you can think of to talk about that could potentially be uncomfortable or inflammatory in nature for others.
+
+4. Also Avoid:
+* Racial epithets of any kind regardless of context.
+* Excessive Swearing.
+* Misogynist, misandrist, homophobic or transphobic behavior or attitudes.
+
 
