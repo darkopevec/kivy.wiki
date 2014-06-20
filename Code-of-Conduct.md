@@ -50,8 +50,8 @@ if __name__ == '__main__':
 3. Avoid topics that may make others uncomfortable or that are excessively incendiary. #kivy is a community for learning and troubleshooting. There are other places for discussions on sex, drugs, politics, religion, and anything else you can think of to talk about that could potentially be uncomfortable or inflammatory in nature for others.
 
 4. Also Avoid:
-* Racial epithets of any kind regardless of context.
-* Excessive Swearing.
-* Misogynist, misandrist, homophobic or transphobic behavior or attitudes.
+ * Racial epithets of any kind regardless of context.
+ * Excessive Swearing.
+ * Misogynist, misandrist, homophobic or transphobic behavior or attitudes.
 
 
