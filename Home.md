@@ -44,7 +44,7 @@ At Kivy, we love code and coders so we want to help you. Feel free to ask questi
 
 # Development
 
-This part are only internal notes for the devs.
+This section contains internal notes for the Kivy devs.
 
 * [[Kivy 2.0 API breaks]]
 * [[Building Portable Package]]
