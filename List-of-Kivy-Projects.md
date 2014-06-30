@@ -60,6 +60,7 @@
 * [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
 * [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]] A clone of the "numbers" game. A Puzzle type game.
 * [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]] Kognitivo is a personal brain trainer in your pocket! 
+* [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
