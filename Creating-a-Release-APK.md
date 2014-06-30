@@ -2,11 +2,11 @@
 
 ### Fields
 
-* \<my-project\> - The directory for your project
-* \<my-new-key\> - The name of the key you generate
-* \<my-alias\> - A short alias name for the key
-* \<MyProject\> - The name of your project, and APK
-* \<version\> - The version of this APK (not Kivy version)
+* **my-project** - The directory for your project
+* **my-new-key** - The name of the key you generate
+* **my-alias** - A short alias name for the key
+* **MyProject** - The name of your project, and APK
+* **version** - The version of this APK (not Kivy version)
 
 ### Commands
 
