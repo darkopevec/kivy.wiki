@@ -35,7 +35,7 @@ Note, for testing purposes, it's important to schedule and unschedule callables 
 
    As is expected, unscheduling by event is very fast now. However, unscheduling by the callback is still slow because we have to iterate over all the events in the set to find the event associated with the callback.
 
-   As a side note, when iterating over a set, e.g. `events = set(range(1000))`, it is faster to do `for x in list(events)` than `for x in events`.
+   As a side note, when iterating over a set, e.g. ``events = set(range(1000))``, it is faster to do ``for x in list(events)`` than ``for x in events``.
 
    Further issues with sets, is that they are unordered. Using a ordered set, such as the OrderedDict would only reduce performance, both in memory and speed.
 
@@ -57,7 +57,7 @@ Note, for testing purposes, it's important to schedule and unschedule callables 
     unschedule_by_event: 14.0717239199
     tick: 13.8969306638
 
-6. The final method as implemented now in master is to use a more random hash. For this we use the address of the event (`id(event)` in CPython) as follows: ``(id(cb) & 0xFF00) >> 8``. This creates an 8 bit number from the second byte of the address. 
+6. The final method as implemented now in master (https://github.com/kivy/kivy/pull/2310) is to use a more random hash. For this we use the address of the event (``id(event)`` in CPython) as follows: ``(id(cb) & 0xFF00) >> 8``. This creates an 8 bit number from the second byte of the address. 
 
    Now, we can statically create a list of 256 items and index it with the hash. The randomness of the hash ensures a fairly equal distribution of events among the 256 slots. Furthermore, instead of a tree depth of 2, we can increase the depth by splitting the 8 bits in two 4 bits for another layer etc. 
 
