@@ -2,7 +2,7 @@
 
 **[[The Gallery|http://kivy.org/#gallery]]**
 
-* [[Particle Panda|http://www.particlepanda.com/]] by [[Chaos Buffalo Labs|http://www.chaosbuffalolabs.com/]]
+* [[Particle Panda|http://www.particlepanda.com/]] by [[Chaos Buffalo Labs|http://www.chaosbuffalolabs.com/]] (broken link)
 * [[Yeco|http://www.multitouchmusic.com/software-2/yeco/]] by Graham Comerford
 * [[Processcraft|http://showgen.com/]] by [[Showgen Ltd|http://showgen.com/]]
 * TicTacTouch by Dominique Burnand and Livio Conzett
