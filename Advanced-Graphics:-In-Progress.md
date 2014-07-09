@@ -201,3 +201,6 @@ void main (void){
 Save this as myshader.glsl and uncomment the associated shader setting line in your program and you should see:
 
 ![Result Kitten](http://kivent.org/images/resultkitten.png)
+
+## Customizing Your Vertex Format - Let's do the GL Triangle Example Thing
+
