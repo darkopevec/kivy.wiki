@@ -123,6 +123,9 @@ class CustomShaderWidget(Widget):
         #We must do this, if no other widget has been loaded the 
         #GL context may not be fully prepared
         EventLoop.ensure_window() 
+        #Most likely you will want to use the parent projection and modelview
+        #in order for your widget to behave as others do, there are times where you 
+        #may want to control these directly however.
         self.canvas = RenderContext(use_parent_projection=True,
             use_parent_modelview=True)
         #self.canvas.shader.source = 'myshader.glsl'
@@ -142,3 +145,57 @@ class CustomShaderApp(App):
 if __name__ == '__main__':
     CustomShaderApp().run()
 ```
+
+Ok great so we have an in color Kitten Image as normal. Let's change our shader:
+
+```glsl
+---VERTEX SHADER---
+#ifdef GL_ES
+    precision highp float;
+#endif
+
+/* Outputs to the fragment shader */
+varying vec4 frag_color;
+varying vec2 tex_coord0;
+
+/* vertex attributes */
+attribute vec2     vPosition;
+attribute vec2     vTexCoords0;
+
+/* uniform variables */
+uniform mat4       modelview_mat;
+uniform mat4       projection_mat;
+uniform vec4       color;
+uniform float      opacity;
+
+void main (void) {
+  frag_color = color * vec4(1.0, 1.0, 1.0, opacity);
+  tex_coord0 = vTexCoords0;
+  gl_Position = projection_mat * modelview_mat * vec4(vPosition.xy, 0.0, 1.0);
+}
+
+
+---FRAGMENT SHADER---
+#ifdef GL_ES
+    precision highp float;
+#endif
+
+/* inputs from the vertex shader */
+varying vec4 frag_color;
+varying vec2 tex_coord0;
+
+/* uniform texture samplers */
+uniform sampler2D texture0;
+
+/*this is the only part of the default shader we need to change to grayscale our kitten:
+we need to take the average of the rgb channels and then assign rgb to be the average */
+void main (void){
+    vec4 pixel_color = frag_color * texture2D(texture0, tex_coord0);
+    float average = (pixel_color[0] + pixel_color[1] + pixel_color[2])/3.;
+    gl_FragColor = vec4(average, average, average, pixel_color[3]);
+}
+```
+
+Save this as myshader.glsl and uncomment the associated shader setting line in your program and you should see:
+
+![Result Kitten](http://kivent.org/images/resultkitten.png)
