@@ -38,7 +38,7 @@ When you ask for help, remember that you are asking other busy people around the
 
 5. If your code follows PEP8 you will most likely receive a quicker answer.
 
-6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after answering your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
+6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after asking your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
 
 # Conversation guidelines
 
