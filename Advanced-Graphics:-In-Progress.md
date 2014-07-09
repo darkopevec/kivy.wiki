@@ -124,9 +124,9 @@ class CustomShaderWidget(Widget):
         #We must do this, if no other widget has been loaded the 
         #GL context may not be fully prepared
         EventLoop.ensure_window() 
-        #Most likely you will want to use the parent projection and modelview
-        #in order for your widget to behave as others do, there are times where you 
-        #may want to control these directly however.
+        #Most likely you will want to use the parent projection 
+        #and modelviev in order for your widget to behave the same
+        #as the rest of the widgets
         self.canvas = RenderContext(use_parent_projection=True,
             use_parent_modelview=True)
         #self.canvas.shader.source = 'myshader.glsl'
