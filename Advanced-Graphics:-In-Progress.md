@@ -52,7 +52,8 @@ attribute vec2     vPosition;
 attribute vec2     vTexCoords0;
 
 /* uniform variables, these values are constant across everything in the 
-canvas this shader is running on (but can be uniquely set for separate instances of canvas) */
+canvas this shader is running on (but can be uniquely set for 
+separate instances of canvas) */
 uniform mat4       modelview_mat;
 uniform mat4       projection_mat;
 uniform vec4       color;
@@ -187,8 +188,9 @@ varying vec2 tex_coord0;
 /* uniform texture samplers */
 uniform sampler2D texture0;
 
-/*this is the only part of the default shader we need to change to grayscale our kitten:
-we need to take the average of the rgb channels and then assign rgb to be the average */
+/*this is the only part of the default shader we need to change 
+to grayscale our kitten: we need to take the average of the rgb 
+channels and then assign rgb to be the average */
 void main (void){
     vec4 pixel_color = frag_color * texture2D(texture0, tex_coord0);
     float average = (pixel_color[0] + pixel_color[1] + pixel_color[2])/3.;
