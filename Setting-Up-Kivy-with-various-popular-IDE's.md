@@ -29,7 +29,7 @@ Replacing "C:\kivy" with your path to your kivy package
 * GST_REGISTRY = c:\kivy\gstreamer\registry.bin
 * GST_PLUGIN_PATH = c:\kivy\gstreamer\lib\gstreamer-0.10
 * PATH = c:\kivy;c:\kivy\Python;c:\kivy\gstreamer\bin;c:\kivy\MinGW\bin;%PATH%
-* PYTHONPATH = c:\kivy\kivy;%PYTHONPATH%
+* PYTHONPATH = c:\kivy\kivy\kivy;%PYTHONPATH%
 
 In order to get Kivy package auto-complete in the IDE, it is sometimes necessary to copy C:\kivy\kivy\kivy into C:\kivy\Python\Lib\site-packages or make an equivalent symlink/junction. We recommend the latter as it prevents duplication and makes this code easier to update/edit.
 
