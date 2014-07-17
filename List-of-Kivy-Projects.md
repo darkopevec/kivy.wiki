@@ -62,7 +62,8 @@
 * [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]] Kognitivo is a personal brain trainer in your pocket! 
 * [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
 * [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]] A simple fun frog game for young kids
-
+* [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]] 
+A delightful game where you chase after spiders and zap them with your torch or stomp them.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
