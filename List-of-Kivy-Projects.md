@@ -28,6 +28,7 @@
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
+* [[BA Financial Calculator| https://play.google.com/store/apps/details?id=org.bacalfree.bacalfree]]
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
 * [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
