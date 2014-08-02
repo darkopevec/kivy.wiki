@@ -13,13 +13,17 @@ When you ask for help, remember that you are asking other busy people around the
     kv = """
     <Test>:
         Button:
-            text: 'Hello world!
+            text: 'Hello world!'
+            on_press: root.callback(self.text)
     """
     
     Builder.load_string(kv)
     
+    
     class Test(BoxLayout):
-        pass
+        def callback(self, text):
+            print(text)
+    
     
     class TestApp(App):
         def build(self):
