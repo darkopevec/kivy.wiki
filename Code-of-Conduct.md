@@ -4,32 +4,30 @@ When you ask for help, remember that you are asking other busy people around the
 
 1. Have example code or error logs when you ask your question. It is very hard to read minds over the internet. Being specific and to the point will make it easier for someone who knows the answer to help you. Do not post large log/code copy & pastes to the channel, instead use a site such as http://pastebin.com or https://gist.github.com.
 
-2. Try to contain your example following this template. When everything is all in one file it lowers the amount of effort it takes for someone to run your app and find the problem. Ensure your question code (a) runs and (b) contains only code related to your problem. This will ensure the speediest potential answer to your question.
+2. Try to contain your example following this template. When everything is all in one file it lowers the amount of effort it takes for someone to run your app and find the problem. Ensure your question code (a) runs and (b) contains only code related to your problem (most bugs can be reproduced in an app with less than 50 lines, one needs to have a _very_ good reason to post a longer example). This will ensure the speediest potential answer to your question.
     ```python
     from kivy.app import App
     from kivy.lang import Builder
     from kivy.uix.boxlayout import BoxLayout
-     
-     
+    
     kv = """
     <Test>:
         Button:
+            text: 'Hello world!
     """
-     
+    
     Builder.load_string(kv)
-     
-     
+    
     class Test(BoxLayout):
-        def __init__(self, **kwargs):
-            super(Test, self).__init__(**kwargs)
-     
-     
+        pass
+    
     class TestApp(App):
         def build(self):
             return Test()
-     
+    
     if __name__ == '__main__':
         TestApp().run()
+
     ```
 
 3. If your code does need some type of resource (perhaps you are having issues with loading an image or something), make sure to include that. If we can't run your examples and see the problem, it will be much harder to help. Make sure to distribute this in an easy way so that people can quickly take a look.
