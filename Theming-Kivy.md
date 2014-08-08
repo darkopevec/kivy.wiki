@@ -21,7 +21,7 @@ The 'defaulttheme-0.png' is used together with the `<KIVY_DATA_DIR>/style.kv` fi
 
 ## Resources
 * The list of default individual images can be found on the [tools/theming](https://github.com/kivy/kivy/tree/master/kivy/tools/theming) subfolder.
-* Milos Bulatovic has prepared [some themes](https://github.com/squarrel/kivy-themes) which are freely available on his [github account](https://github.com/squarrel)
+* Milos Bulatovic has prepared [some themes](https://github.com/squarrel/kivy-themes) which are freely available on his [github account](https://github.com/squarrel).
 * An article on [Theming in Kivy](http://radar.oreilly.com/2014/05/theming-in-kivy.html) by Dusty Phillips covers some important concepts.
 
 # FlatKivy
