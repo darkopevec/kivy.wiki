@@ -25,7 +25,20 @@ The 'defaulttheme-0.png' is used together with the `<KIVY_DATA_DIR>/style.kv` fi
 * An article on [Theming in Kivy](http://radar.oreilly.com/2014/05/theming-in-kivy.html) by Dusty Phillips covers some important concepts.
 
 # FlatKivy
-Heavily based on concepts on display in [Google's Material Design](http://www.google.com/design/spec/material-design/introduction.html) concept and the Windows "Modern" interface, this effort goes a little beyond just retheming the existing UI elements.  A preview can be found on [youtube](https://www.youtube.com/watch?v=QXazKXy_OZo).
+Heavily based on concepts on displayed in [Google's Material Design](http://www.google.com/design/spec/material-design/introduction.html) and the Windows "Modern" interface, this effort goes a little beyond just retheming the existing UI elements. A preview can be found on [youtube](https://www.youtube.com/watch?v=QXazKXy_OZo).
 
-. You can check out the theme in the app here: https://www.youtube.com/watch?v=QXazKXy_OZo
+One of the main goals of the project was to make theming an application significantly easier: rather than specifying raw numbers, FlatKivy provides user-definable lookup tables for font 'style' (a mixture of actual typeface, font_size, and opacity following google's typography recommendations), colors (the entirety of the color palette in the Material Design document is built in), and a system for creating arbitrary theming rules for your widgets that can live in one place in your code and be applied everywhere transparently. This creates ui elements that are human readable, faster and easier to work with for the programmer yet and more freeing for the designer. 
 
+## Pros
+* Thoroughly modern looking
+* Highly scalable over different resolutions
+* Flexible
+* Based on Google usability studies
+
+# Cons
+* Experimatal
+* Undocumented
+* Pioneering (few help resources available)
+
+# Resources
+* [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
