@@ -19,4 +19,8 @@ The 'defaulttheme-0.png' is used together with the `<KIVY_DATA_DIR>/style.kv` fi
 * Limited in customizability
 * Bitmap usage may be limiting on hi-res displays
 
-## More
+## Resources
+* The list of default individual images can be found on the [tools/theming](https://github.com/kivy/kivy/tree/master/kivy/tools/theming) subfolder.
+* Squarrel has prepared [some themes](https://github.com/squarrel/kivy-themes) which are freely available on his [github account](https://github.com/squarrel)
+
+
