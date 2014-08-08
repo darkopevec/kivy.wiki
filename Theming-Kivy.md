@@ -42,3 +42,5 @@ One of the main goals of the project was to make theming an application signific
 
 # Resources
 * [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
+
+TODO: Research more options
