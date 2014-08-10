@@ -35,12 +35,15 @@ One of the main goals of the project is to make theming an application significa
 * Flexible
 * Based on Google usability studies
 
-# Cons
+## Cons
 * Experimatal
 * Undocumented
 * Pioneering (few help resources available)
 
-# Resources
+## Resources
 * [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
 
-TODO: Research more options
+# Rolling Your Own
+Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an enirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
+
+If you choose this route, be sure to consider the full scope of widgets you will require before taking the plunge.
