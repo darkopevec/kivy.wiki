@@ -40,6 +40,7 @@ At Kivy, we love code and coders so we want to help you. Feel free to ask questi
 # Miscellaneous
 
 * [[List of Kivy Projects]]: Projects that were created using Kivy
+* [Theming Kivy](https://github.com/kivy/kivy/wiki/Theming-Kivy) - Various approaches and guides to theme your Kivy app.
 * [Kivy Artwork](https://github.com/Zen-CODE/kivybits/tree/master/Artwork) - A small collection of Kivy Logo's and wallpapers.
 
 # Development
