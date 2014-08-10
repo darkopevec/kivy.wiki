@@ -44,6 +44,6 @@ One of the main goals of the project is to make theming an application significa
 * [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
 
 # Rolling Your Own
-Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an enirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
+Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an entirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
 
 If you choose this route, be sure to consider the full scope of widgets you will require before taking the plunge.
