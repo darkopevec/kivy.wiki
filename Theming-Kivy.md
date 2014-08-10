@@ -1,6 +1,6 @@
 # The Default Theme
 
-The default Kivy theme is based on the Moblin?? <check> mobile interface. Although we consider it simple and elegant, it may not suit everyone's needs.
+The default Kivy theme is loosely based on the [Moblin](http://en.wikipedia.org/wiki/Moblin) mobile interface. Although we consider it simple and elegant, it may not suit everyone's needs.
 
 There are various approaches to giving Kivy a new and unique look. These are described below including a discussion of their advantages and disadvantages.
 
