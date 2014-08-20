@@ -167,3 +167,5 @@ if __name__ == '__main__':
 
 ##Comments
 # Section for user comments
+
+Why must OpenGL operations be done in the main thread? Is it possible to have a main control/adapter thread that opens a thread for kivy and a thread for model operations?
