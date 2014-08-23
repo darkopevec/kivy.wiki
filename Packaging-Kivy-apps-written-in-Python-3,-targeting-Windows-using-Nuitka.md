@@ -15,7 +15,7 @@ Install [Nuitka 0.5.4.3 Python3.3 32 bit MSI](http://nuitka.net/releases/Nuitka-
 
 ## Preparing the app
 
-A compiled app with disabled cosole will only run if ```stdin```, ```stdout``` and ```stderr``` are redirected. The ```KIVY_DATA_DIR``` environment variable should be also set, otherwise Kivy will not find some of its asssets.
+A compiled app with disabled console will only run if ```stdin```, ```stdout``` and ```stderr``` are redirected. The ```KIVY_DATA_DIR``` environment variable should be also set, otherwise Kivy will not find some of its asssets.
 
 The following sample app will be packaged in this guide, call the ```prep_win_standalone``` function the same way at the start of your ```main.py```:
 ```python
