@@ -19,7 +19,7 @@ The code file below defines a full example App as well as just the ScrollableLab
 ## Files
 
 #### file.py
-```
+```python
 from kivy.app import App
 from kivy.uix.label import Label
 from kivy.uix.scrollview import ScrollView
