@@ -40,3 +40,8 @@ This page is not a wishlist for new features of kivy, it's here to document API 
   More concretely, we might imagine that version 2.1.0 is a long-term release where by versions 2.1.1-2.1.x 
   are considered bug-fix only releases. Further, features deprecated in version 2.1.0 would be marked for 
   removal in version 2.5.0.  
+
+## Gestures
+- Abstract algorithms to support future changes (and remove the current kivy.gesture/kivy.multistroke redundancy)
+- uix.touchanalyzer should be changed to a behavior for tracking touches
+- Use JSON or other format for saving gestures, current format is not good
