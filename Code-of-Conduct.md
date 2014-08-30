@@ -59,9 +59,8 @@ When you ask for help, remember that you are asking other busy people around the
 
 3. Avoid topics that may make others uncomfortable or that are excessively incendiary. #kivy is a community for learning and troubleshooting. There are other places for discussions on sex, drugs, politics, religion, and anything else you can think of to talk about that could potentially be uncomfortable or inflammatory in nature for others.
 
-4. Also Avoid:
- * Racial epithets of any kind regardless of context.
- * Excessive Swearing.
- * Misogynist, misandrist, homophobic or transphobic behavior or attitudes.
-
+4. Also avoid:
+ * Racial epithets of any kind regardless of context
+ * Misogynist, misandrist, homophobic and transphobic behavior or attitudes
+ * Excessive swearing
 
