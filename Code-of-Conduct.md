@@ -1,4 +1,4 @@
-# Asking for help in Kivy
+# Asking for help on [#kivy](https://webchat.freenode.net/?nick=kvuser&channels=kivy) and [kivy-users](https://groups.google.com/group/kivy-users)
 
 When you ask for help, remember that you are asking other busy people around the world to give you free help. If you respect their time, it is far more likely you will find the answer you want. Following these guidelines will reduce the amount of time it takes for someone to look through your code and help you which greatly increases the chances of you getting helped:
 
