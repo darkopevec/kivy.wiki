@@ -8,21 +8,30 @@ When you ask for help, remember that you are asking other busy people around the
     ```python
     from kivy.app import App
     from kivy.lang import Builder
+    from kivy.factory import Factory
     from kivy.uix.boxlayout import BoxLayout
     
     kv = """
+    <NewB@Button>:
+        text: 'New button'
+    
     <Test>:
+        orientation: 'vertical'
         Button:
-            text: 'Hello world!'
-            on_press: root.callback(self.text)
+            text: 'Add a new button'
+            on_press: root.callback()
     """
     
     Builder.load_string(kv)
     
     
     class Test(BoxLayout):
-        def callback(self, text):
-            print(text)
+        def __init__(self, *args, **kwargs):
+            super(Test, self).__init__(*args, **kwargs)
+            self.callback()
+    
+        def callback(self):
+            self.add_widget(Factory.NewB())
     
     
     class TestApp(App):
