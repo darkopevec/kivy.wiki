@@ -47,7 +47,7 @@ When you ask for help, remember that you are asking other busy people around the
 
 4. Please submit code in English. Kivy is an international community and the person helping you could be from almost anywhere in the world. It is much harder to follow the logic of your code in an alternate language.
 
-5. If your code follows PEP8 you will most likely receive a quicker answer.
+5. If your code follows [PEP8](http://legacy.python.org/dev/peps/pep-0008/) you will most likely receive a quicker answer.
 
 6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after asking your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
 
