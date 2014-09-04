@@ -43,6 +43,7 @@ To install:
 * On Pycharm’s main menu, click File-> Import
 * Select this fileand PyCharm will present a dialog with filetypes ticked. Click OK.
 * You are done. Restart PyCharm.
+
 # Specific
 
 * [[How to use Python Tools for Visual Studio to develop and run Kivy Applications|http://www.ocularsoftware.com/2013/11/how-to-use-python-tools-for-visual-studio-to-develop-and-run-kivy-applications/]]
