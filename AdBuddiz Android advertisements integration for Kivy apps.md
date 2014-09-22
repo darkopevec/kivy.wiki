@@ -8,10 +8,14 @@ First, you need to create account at [AdBuddiz](adbuddiz.com). Next, you must ad
 
 Next step is to open [AdBuddiz documentation](https://publishers.adbuddiz.com/portal/support/java). It will help you understand the code.
 
-## 2. Add correct permissions to your buildozer.spec file
+## 2. Add correct permissions and settings to your buildozer.spec file
 
 ```python
 android.permissions = INTERNET,ACCESS_WIFI_STATE,ACCESS_NETWORK_STATE
+```
+
+```python
+android.add_jars = %(source.dir)s/libs/*.jar
 ```
 
 ## 3. Add AdBuddiz Activity to your project's AndroidManifest.tmpl.xml file.
