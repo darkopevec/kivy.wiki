@@ -8,20 +8,33 @@ First, you need to create account at [AdBuddiz](adbuddiz.com). Next, you must ad
 
 Next step is to open [AdBuddiz documentation](https://publishers.adbuddiz.com/portal/support/java). It will help you understand the code.
 
-## 2. Import pyjnius autoclass module in your main.py
+## 2. Add correct permissions to your buildozer.spec file
+
+```python
+android.permissions = INTERNET,ACCESS_WIFI_STATE,ACCESS_NETWORK_STATE
+```
+
+## 3. Add AdBuddiz Activity to your project's AndroidManifest.tmpl.xml file.
+
+```xml
+<activity android:name="com.purplebrain.adbuddiz.sdk.AdBuddizActivity" 
+               android:theme="@android:style/Theme.Translucent" />
+```
+
+## 4. Import pyjnius autoclass module in your main.py
 
 ```python 
 from jnius import autoclass
 ```
 
-## 3. Use autoclass to access classes of your app's activity and AdBuddiz class
+## 5. Use autoclass to access classes of your app's activity and AdBuddiz class
 
 ```python
 PythonActivity=autoclass("org.renpy.android.PythonActivity")
 AdBuddiz=autoclass("com.purplebrain.adbuddiz.sdk.AdBuddiz")
 ```
 
-## 4. Final: use accessed classes to initialise the SDK, load the Ads cache and show Ad Interstitial
+## 6. Final: use accessed classes to initialise the SDK, load the Ads cache and show Ad Interstitial
 
 Above functions will initialise your SDK with your Publisher Key from AdBuddiz (KEY is just the string), download the Ads to show and finally show the Ads.
 
@@ -35,7 +48,7 @@ AdBuddiz.showAd(PythonActivity.mActivity)
 
 If you want to activate the test mode, just call the `AdBuddiz.setTestModeActive()` before the `AdBuddiz.cacheAds(PythonActivity.mActivity)` function.
 
-## 5. Simple App with the AdBuddiz usage example
+## 7. Simple App with the AdBuddiz usage example
 
 ```python
 from kivy.app import App
