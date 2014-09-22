@@ -44,9 +44,7 @@ Above functions will initialise your SDK with your Publisher Key from AdBuddiz (
 
 ```python
 AdBuddiz.setPublisherKey("KEY")
-
 AdBuddiz.cacheAds(PythonActivity.mActivity)
-
 AdBuddiz.showAd(PythonActivity.mActivity)
 ```
 
