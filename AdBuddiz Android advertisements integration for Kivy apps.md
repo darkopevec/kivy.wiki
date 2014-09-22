@@ -1,4 +1,4 @@
-# AdBuddiz Android advertisements integration for Kivy apps
+# How to integrate AdBuddiz advertisements SDK with Kivy application deployed to Android device
 
 Many developers that creates apps with Kivy framework want to include advertisements in their programs. Only RevMob has own SDK for Kivy, the rest of advertisements programs has only SDKs for Android/Java. But, with pyjnius and buildozer it is possible to include such advertisements in your application. This article will show you how to implement AdBuddiz advertisement system in your Kivy application.
 
