@@ -2,6 +2,10 @@ This page is here to take note of all the api break we should think about when i
 
 This page is not a wishlist for new features of kivy, it's here to document API design decisions that proved to be limiting or inconsistent with other parts of the framework, and will be changed. It's meant for developers to discuss such changes, not for users to propose them, please report about issues in kivy tracker instead if you feel you found such an issue.
 
+## Global
+
+- Kivy is invasive at import: install root logger, configure few things, create window gl if needed, etc. Find a way to move to something less invasive, if possible.
+
 ## Widgets
 
 - `ModalView.background` / `ModelView.background_color` inconsistency: the `background_color` doesn't control the `background` image.
