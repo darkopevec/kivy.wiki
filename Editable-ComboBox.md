@@ -12,8 +12,7 @@ A DropDown attached to a TextInput
 
 ####ComboEdit.py
 
-```
-#!python
+```python
 from kivy.uix.floatlayout import FloatLayout
 from kivy.uix.dropdown import DropDown
 from kivy.uix.textinput import TextInput
