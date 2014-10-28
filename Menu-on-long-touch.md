@@ -2,7 +2,7 @@
 * *author: Gabriel Pettier*
 * *kivy: >= 1.1.1*
 
-A simple way to create a menu that shows when user do a long touch.
+A simple way to create a menu that shows when the user does a long touch.
 
 
 ## Code
