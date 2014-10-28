@@ -44,31 +44,30 @@
 * [[Exn Molecular Weight Calc|https://play.google.com/store/apps/details?id=com.motaj.mwcf]]
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
-* [[PinoyChat|https://play.google.com/store/apps/details?id=org.coresec.pinoychat]] Mobile Chat rooms by Mark Anthony Pequeras
-* [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]] Text to speech app
-* [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]] Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
-* [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]] A timer for immersion coffee systems like the Clever Drip
-* [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]] Reversi Othello game
-* [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]] A plane wave superposition using shaders
-* [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]] Asteroid remake game
-* [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]] A Lotto Checker for South African Lotto players
-* [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]] An educational tool to help master basic mathematical skills.
+* [[PinoyChat|https://play.google.com/store/apps/details?id=org.coresec.pinoychat]]: Mobile Chat rooms by Mark Anthony Pequeras
+* [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]]: Text to speech app
+* [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
+* [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]]: A timer for immersion coffee systems like the Clever Drip
+* [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]]: Reversi Othello game
+* [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]]: A plane wave superposition using shaders
+* [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]]: Asteroid remake game
+* [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]]: A Lotto Checker for South African Lotto players
+* [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]]: An educational tool to help master basic mathematical skills.
 * [[Lebanese Payroll Calculator|https://play.google.com/store/apps/details?id=l.l.l.l]]
 * [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
 * [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
 * [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
-* [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]] Android client for quizzn.com
-* [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]] Android client for quizzn.com
-* [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]] Simple tax estimator for the self-employed
+* [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]]: Android client for quizzn.com
+* [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]]: Android client for quizzn.com
+* [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]]: Simple tax estimator for the self-employed
 * [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
-* [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]] A clone of the "numbers" game. A Puzzle type game.
-* [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]] Kognitivo is a personal brain trainer in your pocket! 
+* [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]]: A clone of the "numbers" game. A Puzzle type game.
+* [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]]: Kognitivo is a personal brain trainer in your pocket! 
 * [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
-* [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]] A simple fun frog game for young kids
-* [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]] 
-A delightful game where you chase after spiders and zap them with your torch or stomp them.
+* [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]]: A simple fun frog game for young kids
+* [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]]: A delightful game where you chase after spiders and zap them with your torch or stomp them.
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
-* [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]] A fun puzzle game that is easy to learn but hard to master.
+* [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]]: A fun puzzle game that is easy to learn but hard to master.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
