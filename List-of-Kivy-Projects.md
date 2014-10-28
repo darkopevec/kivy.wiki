@@ -68,6 +68,7 @@
 * [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]] 
 A delightful game where you chase after spiders and zap them with your torch or stomp them.
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
+* [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]] A fun puzzle game that is easy to learn but hard to master.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
