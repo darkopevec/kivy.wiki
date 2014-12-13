@@ -42,17 +42,17 @@ AdBuddiz=autoclass("com.purplebrain.adbuddiz.sdk.AdBuddiz")
 
 You should request to cache ads as soon as your app starts with the following code:
 ```python
-AdBuddiz.setPublisherKey("TEST_PUBLISHER_KEY") # replace with your real app key
+AdBuddiz.setPublisherKey("TEST_PUBLISHER_KEY") # Replace with your real app key
+AdBuddiz.setTestModeActive() # Comment this line before releasing!
 AdBuddiz.cacheAds(PythonActivity.mActivity)
 ```
+Before releasing the application you need to replace the test API key with your actual key and disable the test mode. Keep test mode enabled while testing, as repeated installations on the same device are against their terms of use.
 
 Whenever you want to display an ad, call showAd().
 We recommend this call be made where there is a natural break in play like between levels for example.
 ```
 AdBuddiz.showAd(PythonActivity.mActivity)
 ```
-
-If you want to activate the test mode, just call the `AdBuddiz.setTestModeActive()` before the `AdBuddiz.cacheAds(PythonActivity.mActivity)` function.
 
 ## 7. Simple App with the AdBuddiz usage example
 
