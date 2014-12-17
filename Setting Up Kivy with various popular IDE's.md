@@ -4,34 +4,15 @@ Setting up an IDE to use Kivy generally involves pointing it to the appropriate 
 
 If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work.
 
-
-## Setting up PyCharm on Windows (New)
-
-An alternative way of setting up PyCharm with the [pre-packaged Kivy Python interpreter](http://kivy.org/#download) involves configuring two different project interpreters once and then using them for Kivy projects. One is the bootstrapper, which will run the Kivy application and one is the project interpreter, which takes care of autocompletion etc. for the project.
-
- - Unpack the Kivy package into a folder.
- - [Create a symbolic link](http://www.howtogeek.com/howto/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/) for "kivy.bat" pointing to "python.bat" in the same directory (mklink python.bat kivy.bat).
- - Add 2 new Python interpreters in PyCharm.
-  - Bootstrapper: Choose the earlier created "python.bat" from the Kivy package folder.
-  - Project Interpreter: Choose the "python.exe" from the Python subdirectory in the Kivy package folder.
- - For the project interpreter click on the paths-tab and add the path to the "kivy" directory directly contained in the Kivy package folder.
- - Save all settings and ignore warnings about "Invalid output format". ([Screenshot](http://i.imgur.com/YGtQEfr.png))
- - Make sure that the project interpreter is set to our earlier created configuration.
- - Create a new run configuration and set the Python interpreter to our earlier created bootstrapper. ([Screenshot](http://i.imgur.com/NUaCkxh.png))
- - Simply run the configuration to execute your script. (Screenshot [1](http://i.imgur.com/uPjKxZw.png), [2](http://i.imgur.com/3cXnVqm.png))
-
-
-## Setting up PyCharm on Windows (Old)
-
-If you are using the Windows portable package, you will need to add the following to your environment variables.
-
-Replacing "C:\kivy" with your path to your kivy package
-* GST_REGISTRY = c:\kivy\gstreamer\registry.bin
-* GST_PLUGIN_PATH = c:\kivy\gstreamer\lib\gstreamer-0.10
-* PATH = c:\kivy;c:\kivy\Python;c:\kivy\gstreamer\bin;c:\kivy\MinGW\bin;%PATH%
-* PYTHONPATH = c:\kivy\kivy\kivy;%PYTHONPATH%
-
-In order to get Kivy package auto-complete in the IDE, it is sometimes necessary to copy C:\kivy\kivy\kivy into C:\kivy\Python\Lib\site-packages or make an equivalent symlink/junction. We recommend the latter as it prevents duplication and makes this code easier to update/edit.
+## Setting up Kivy with PyCharm 4 on Windows
+ 1. Go to where you placed the [Kivy for Windows package](http://kivy.org/docs/installation/installation-windows.html).
+ 1. Copy kivy.bat to python.bat
+ 1. Open your project in PyCharm
+ 1. File -> Settings -> Project -> Project Interpreter
+ 1. Click the settings symbol to the right of the project interpreter drop down
+ 1. Add local
+ 1. Select the python.bat you created earlier
+ 1. OK
 
 ## KV Lang Auto-completion and Highlighting
 
