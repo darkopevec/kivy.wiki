@@ -29,11 +29,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 * [Pyobjus](https://github.com/kivy/pyobjus): a Python module to access Objective-C class as Python class, using Objective-C runtime reflection
 * [Knappdor on github](https://github.com/knappador?tab=repositories): For Facebook/Twitter on Android, native Android dialogs and Toast, billing examples and more
 * [Google integration](http://cheparev.com/kivy-recipe-google-analytics-and-bug-monitoring/): Kivy recipe for Google analytics, play services and bug reporting.
-* [Google Play Recipes](http://cheparev.com/kivy-recipe-google-play-services/): A google Play Services client by Sergey Cheparev.
-
-
-
-
+* [Google Play Recipes](http://cheparev.com/kivy-recipe-google-play-services/): A Google Play Services client by Sergey Cheparev.
 
 # Getting help
 
