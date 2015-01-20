@@ -17,8 +17,7 @@ If you have installed Kivy as you default Python interpreter, you can often just
 ## Setting up Kivy with PyCharm 4 on OS/X
 1.  Open your project in PyCharm
 2.  Run -> Edit Configurations -> Environment Variables
-
-![config pycharm 1](![click to edit environment variables](https://cloud.githubusercontent.com/assets/159998/5813493/38e62386-a033-11e4-91af-a5502565f856.png))
+![Where to click to edit variables](https://cloud.githubusercontent.com/assets/159998/5813493/38e62386-a033-11e4-91af-a5502565f856.png)
 
 3.  Add entries for the several required variables.
 ![required enviornment variables](https://cloud.githubusercontent.com/assets/159998/5813513/aad293c6-a033-11e4-9779-11c0bb5bf903.png)
