@@ -14,6 +14,18 @@ If you have installed Kivy as you default Python interpreter, you can often just
  1. Select the python.bat you created earlier
  1. OK
 
+## Setting up Kivy with PyCharm 4 on OS/X
+1.  Open your project in PyCharm
+2.  Run -> Edit Configurations -> Environment Variables
+
+![config pycharm 1](![click to edit environment variables](https://cloud.githubusercontent.com/assets/159998/5813493/38e62386-a033-11e4-91af-a5502565f856.png))
+
+3.  Add entries for the several required variables.
+![required enviornment variables](https://cloud.githubusercontent.com/assets/159998/5813513/aad293c6-a033-11e4-9779-11c0bb5bf903.png)
+
+4.  If you have a non-standard installation, you can get the updated environment variables by running the kivy script interactively:
+![example using kivy shell](https://cloud.githubusercontent.com/assets/159998/5813631/50fa9b3a-a035-11e4-99ce-9770ae8e5de3.png)
+
 ## KV Lang Auto-completion and Highlighting
 
 Xuton has kindly developed a file type extension that gives you full syntax highlighting and auto-completion for KV files.
