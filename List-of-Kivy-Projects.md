@@ -69,7 +69,7 @@
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
 * [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]]: A fun puzzle game that is easy to learn but hard to master.
 * [[SlideWords|https://play.google.com/store/apps/details?id=org.picty.slidewords&hl=en]]: A challenging word search puzzle game.
-* [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]:
+* [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
