@@ -4,7 +4,7 @@ This article will show you how to implement AdBuddiz advertisement system in you
 
 ## 1. SDK download and opening documentation
 
-First, you need to create account at [AdBuddiz](adbuddiz.com). After that step, you can download AdBuddiz SDK. Now just unpack the JAR file with SDK from downloaded ZIP file and put it in the /libs directory of your Kivy project. Once you add your first application you can get the API keyy. You don't need to publish it on the play store right away, just type the package name and click "Ok", then "Continue" in the error message. You will have to click "Refresh app information" once the app is published and accessible through the main website.
+First, you need to create account at [AdBuddiz](http://adbuddiz.com). After that step, you can download AdBuddiz SDK. Now just unpack the JAR file with SDK from downloaded ZIP file and put it in the /libs directory of your Kivy project. Once you add your first application you can get the API keyy. You don't need to publish it on the play store right away, just type the package name and click "Ok", then "Continue" in the error message. You will have to click "Refresh app information" once the app is published and accessible through the main website.
 
 Next step is to open [AdBuddiz documentation](https://publishers.adbuddiz.com/pub_portal/support/java). It will help you understand the code.
 
