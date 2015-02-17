@@ -72,7 +72,7 @@ I/python  (17950): [INFO              ] [Android     ] App doesn't support pause
 I/python  (17950): [INFO              ] [Base        ] Leaving application in progress...
 ```
 
-This happens because the instertitial ad is a full activity, Android will pause your PythonActivity, and since you haven't declared the on_pause method, it will stop the app. A good idea would be to implement the following methods inside your App class (customize them as needed):
+This happens because the interstitial ad is a full activity, Android will pause your PythonActivity, and since you haven't declared the on_pause method, it will stop the app. A good idea would be to implement the following methods inside your App class (customize them as needed):
 
 ```python
     def on_pause(self):
