@@ -47,5 +47,5 @@ if __name__ == '__main__':
 
 Reference:
 
-https://developer.android.com/intl/es/guide/webapps/webview.html
-https://developer.android.com/intl/es/reference/android/webkit/WebView.html
+https://developer.android.com/guide/webapps/webview.html
+https://developer.android.com/reference/android/webkit/WebView.html
