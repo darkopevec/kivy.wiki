@@ -44,3 +44,8 @@ class ServiceApp(App):
 if __name__ == '__main__':                                                                      
     ServiceApp().run()
 ```
+
+Reference:
+
+https://developer.android.com/intl/es/guide/webapps/webview.html
+https://developer.android.com/intl/es/reference/android/webkit/WebView.html
