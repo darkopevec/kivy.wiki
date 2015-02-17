@@ -8,7 +8,7 @@ Python code for creating a native Android "webview" inside of a Kivy app.
 ## Files
 
 #### main.py
-```
+```python
 
 import kivy                                                                                     
 from kivy.app import App                                                                        
