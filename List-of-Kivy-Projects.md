@@ -13,13 +13,25 @@
 * [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
 * [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 
-## From Kivy's First Programming Contest 
 
 **[[Kivy's Programming Contest|http://kivy.org/#contest]]**
+
+## From Kivy's First Programming Contest
 
 * 1st Place: [[Deflectouch|http://github.com/stocyr/deflectouch/]] by Cyril Stoller
 * 2nd Place: [[Fishlife|http://github.com/zogg/fishlife]] by Zogg
 * 3rd Place: [[Memorykivy|http://github.com/niavlys/memorykivy/]] by Niavlys
+
+## From Kivy's Second Programming Contest
+
+* 1st place: [Opolo](https://github.com/valentin12/kivy_frogs), by Valentin Pratz
+* 2nd place: [Grashof's condition (fourbar)](https://github.com/tygart/fourbar), by Ken Geronilla
+* 3rd place: [ArithmeBricks](https://github.com/zuo/ArithmeBricks), by Jan Kaliszewski (zuo)
+
+## Kivy app of the month 2015
+
+* Kivy App of the Month, January 2015: [Best Vibrator (Material)](https://plus.google.com/102482050431251779760/posts/KrL4EGFQajj)
+* Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
 
@@ -90,7 +102,6 @@
 * [[Electro•pocalypse|http://stratolab.com/electropocalypse/]]: A puzzle game about electricity
 * [[Alamot's Matchstick Puzzles: Free Windows Demo|http://www.mediafire.com/download/wecz0canu537kc9/demo_setup.zip]]
 * [[37.6: A Strategic Game of Dice Placement|https://github.com/spillz/37.6]]: An electronic version of Artem Borovkov's 37.6
-
 
 ## Videos of more Kivy Projects we found on YouTube
 
