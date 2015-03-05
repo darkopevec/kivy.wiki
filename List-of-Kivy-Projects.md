@@ -14,21 +14,21 @@
 * [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 
 
-**[[Kivy's Programming Contest|http://kivy.org/#contest]]**
+## **[[Kivy's Programming Contest|http://kivy.org/#contest]]**
 
-## From Kivy's First Programming Contest
+### From Kivy's First Programming Contest
 
 * 1st Place: [[Deflectouch|http://github.com/stocyr/deflectouch/]] by Cyril Stoller
 * 2nd Place: [[Fishlife|http://github.com/zogg/fishlife]] by Zogg
 * 3rd Place: [[Memorykivy|http://github.com/niavlys/memorykivy/]] by Niavlys
 
-## From Kivy's Second Programming Contest
+### From Kivy's Second Programming Contest
 
 * 1st place: [Opolo](https://github.com/valentin12/kivy_frogs), by Valentin Pratz
 * 2nd place: [Grashof's condition (fourbar)](https://github.com/tygart/fourbar), by Ken Geronilla
 * 3rd place: [ArithmeBricks](https://github.com/zuo/ArithmeBricks), by Jan Kaliszewski (zuo)
 
-## Kivy app of the month 2015
+### Kivy app of the month 2015
 
 * Kivy App of the Month, January 2015: [Best Vibrator (Material)](https://plus.google.com/102482050431251779760/posts/KrL4EGFQajj)
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
@@ -82,6 +82,7 @@
 * [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]]: A fun puzzle game that is easy to learn but hard to master.
 * [[SlideWords|https://play.google.com/store/apps/details?id=org.picty.slidewords&hl=en]]: A challenging word search puzzle game.
 * [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]
+* [[Chess intuition|https://play.google.com/store/apps/details?id=com.logiqub.chessintuition]]
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
