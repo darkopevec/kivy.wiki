@@ -6,7 +6,7 @@ If you have installed Kivy as you default Python interpreter, you can often just
 
 ## Setting up Kivy with PyCharm 4 on Windows
  1. Go to where you placed the [Kivy for Windows package](http://kivy.org/docs/installation/installation-windows.html).
- 1. Copy kivy.bat to python.bat
+ 1. Create a copy of kivy.bat named python.bat
  1. Open your project in PyCharm
  1. File -> Settings -> Project -> Project Interpreter
  1. Click the settings symbol to the right of the project interpreter drop down
