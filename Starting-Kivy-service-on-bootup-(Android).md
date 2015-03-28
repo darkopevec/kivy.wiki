@@ -17,17 +17,29 @@ then build will output it into AndroidManifest.xml anyways.  Note the "." in fro
 Because on boot up there is no Python interpreter, the BroadcastReceiver cannot be coded in Python and adb logcat will report Android unable to load the Java class version of it.  So it must be written in java.  Here is all you need - MyBroadcastReceiver.java : 
 
 package org.myproject.myapp;
+
 import android.content.BroadcastReceiver;
+
 import android.content.Intent;
+
 import android.content.Context;
+
 import org.renpy.android.PythonActivity;
+
 public class MyBroadcastReceiver extends BroadcastReceiver {
+
    public void onReceive(Context context, Intent intent) {
+
        Intent ix = new Intent(context,PythonActivity.class);
+
        ix.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+
        context.startActivity(ix);
+
    }
+
 }
+
 
 where org.myproject.myapp is the package in question specified in your build parameters.  Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet.  Place the java file in android/python-for-android/dist/default/src .  
 
