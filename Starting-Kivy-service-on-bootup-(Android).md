@@ -41,7 +41,7 @@ public class MyBroadcastReceiver extends BroadcastReceiver {
 }
 
 
-where org.myproject.myapp is the package in question specified in your build parameters.  Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet.  Place the java file in android/python-for-android/dist/default/src .  
+where org.myproject.myapp is the package in question specified in your build parameters.  Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet.  Place the java file in android/python-for-android/dist/default/src.  
 
 That's it.  Just run the build with the RECEIVE_BOOT_COMPLETED permission and the needed AndroidManifest.xml will be created with the <receiver> tag as stated above, and you should also see your java file getting compiled.
 
