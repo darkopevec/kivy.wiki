@@ -2,6 +2,7 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 
 # Tag
 
+1. `git clean -dxf`
 1. `git reset --hard`
 1. Edit `kivy/__init__.py`, remove the `-dev` part in `__version__`
 1. Commit with `git commit -am 'bump to $VERSION'
