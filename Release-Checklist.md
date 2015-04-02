@@ -43,8 +43,20 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 
 ## Android examples
 
+### Pictures / Touchtracer
+
 1. Get a fresh python-for-android
-1. `./distribute.sh -m "kivy==1.X.X"
+1. `./distribute.sh -m "kivy==1.X.X"`
 1. `cd dist/default`
 1. `./build.py --package org.kivy.touchtracer --name "Kivy Touchtracer" --version 1.9.0.0 --private ~/code/kivy/examples/demo/touchtracer/ --orientation sensor --window --sdk 14 --minsdk 8 release`
-1. Sign the `bin/KivyTouchracer-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyTouchracer-1.9.0.0`)
+1. `./build.py --package org.kivy.pictures --name "Kivy Pictures" --version 1.9.0.0 --private ~/code/kivy/examples/demo/pictures --orientation sensor --window --sdk 14 --minsdk 8 release`
+1. Sign the `bin/KivyTouchtracer-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyTouchracer-1.9.0.0`)
+1. Sign the `bin/KivyPictures-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyPictures-1.9.0.0`)
+
+### Showcase
+
+1. Get a fresh python-for-android
+1. `./distribute.sh -m "kivy==1.X.X pygments"`
+1. `cd dist/default`
+1. `./build.py --package org.kivy.showcase --name "Kivy Showcase" --version 1.9.0.0 --private ~/code/kivy/examples/demo/showcase/ --orientation sensor --window --sdk 14 --minsdk 8 release`
+1. Sign the `bin/KivyShowcase-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyShowcase-1.9.0.0`)
