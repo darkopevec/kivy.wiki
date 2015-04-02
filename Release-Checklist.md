@@ -41,3 +41,10 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 1. `python setup.py build_portable --deps-url file:\\\c:\Users\tito\Desktop\portable-deps-win32.zip`
 1. Copy the generated package `Kivy-VERSION-py3.3-win32.zip` to the Google drive
 
+## Android examples
+
+1. Get a fresh python-for-android
+1. `./distribute.sh -m "kivy==1.X.X"
+1. `cd dist/default`
+1. `./build.py --package org.kivy.touchtracer --name "Kivy Touchtracer" --version 1.9.0.0 --private ~/code/kivy/examples/demo/touchtracer/ --orientation sensor --window --sdk 14 --minsdk 8 release`
+1. Sign the `bin/KivyTouchracer-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyTouchracer-1.9.0.0`)
