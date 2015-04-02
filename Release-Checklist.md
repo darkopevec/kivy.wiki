@@ -50,8 +50,8 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 1. `cd dist/default`
 1. `./build.py --package org.kivy.touchtracer --name "Kivy Touchtracer" --version 1.9.0.0 --private ~/code/kivy/examples/demo/touchtracer/ --orientation sensor --window --sdk 14 --minsdk 8 release`
 1. `./build.py --package org.kivy.pictures --name "Kivy Pictures" --version 1.9.0.0 --private ~/code/kivy/examples/demo/pictures --orientation sensor --window --sdk 14 --minsdk 8 release`
-1. Sign the `bin/KivyTouchtracer-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyTouchracer-1.9.0.0`)
-1. Sign the `bin/KivyPictures-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyPictures-1.9.0.0`)
+1. Sign the `bin/KivyTouchtracer-1.9.0.0-release.apk` (tito only: `marketrelease bin/KivyTouchracer-1.9.0.0`)
+1. Sign the `bin/KivyPictures-1.9.0.0-release.apk` (tito only: `marketrelease bin/KivyPictures-1.9.0.0`)
 
 ### Showcase
 
@@ -59,7 +59,7 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 1. `./distribute.sh -m "kivy==1.X.X pygments docutils"`
 1. `cd dist/default`
 1. `./build.py --package org.kivy.showcase --name "Kivy Showcase" --version 1.9.0.0 --private ~/code/kivy/examples/demo/showcase/ --orientation sensor --window --sdk 14 --minsdk 8 release`
-1. Sign the `bin/KivyShowcase-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyShowcase-1.9.0.0`)
+1. Sign the `bin/KivyShowcase-1.9.0.0-release.apk` (tito only: `marketrelease bin/KivyShowcase-1.9.0.0`)
 
 ## Launcher
 
@@ -67,4 +67,4 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 1. `./distribute.sh -m "sqlite3 openssl pyopenssl lxml audiostream cymunk ffmpeg pil pyjnius twisted kivy==1.9.0 plyer docutils pygments"`
 1. `cd dist/default`
 1. `./build.py --package org.kivy.pygame --name "Kivy Launcher" --version 1.9.0.0 --launcher --icon templates/launcher-icon.png --presplash templates/launcher-presplash.jpg --sdk 14 --minsdk 8 --permission INTERNET --permission BLUETOOTH --permission ACCESS_COARSE_LOCATION --permission ACCESS_FINE_LOCATION --permission RECORD_AUDIO --permission VIBRATE release`
-1. Sign the `bin/KivyLauncher-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyLauncher-1.9.0.0`)
+1. Sign the `bin/KivyLauncher-1.9.0.0-release.apk` (tito only: `marketrelease bin/KivyLauncher-1.9.0.0`)
