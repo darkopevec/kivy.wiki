@@ -56,7 +56,7 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 ### Showcase
 
 1. Get a fresh python-for-android
-1. `./distribute.sh -m "kivy==1.X.X pygments"`
+1. `./distribute.sh -m "kivy==1.X.X pygments docutils"`
 1. `cd dist/default`
 1. `./build.py --package org.kivy.showcase --name "Kivy Showcase" --version 1.9.0.0 --private ~/code/kivy/examples/demo/showcase/ --orientation sensor --window --sdk 14 --minsdk 8 release`
 1. Sign the `bin/KivyShowcase-1.9.0.0-release.apk` (tito only: `marketrelease bin/bin/KivyShowcase-1.9.0.0`)
