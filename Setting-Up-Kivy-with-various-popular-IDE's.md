@@ -14,6 +14,8 @@ If you have installed Kivy as you default Python interpreter, you can often just
  1. Select the python.bat you created earlier
  1. OK
 
+If "invalid output format" will appear, you can safely ignore it.
+
 ## Setting up Kivy with PyCharm 4 on OS/X
 1.  Open your project in PyCharm
 2.  Run -> Edit Configurations -> Environment Variables
