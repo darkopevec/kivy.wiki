@@ -2,17 +2,17 @@
 
 However, using a method similar to the kivy shell script, we can bootstrap the kivy environment variables into an Anaconda environment pretty easily.
 
-1. Follow the [Anaconda install instructions for Mac OSX](http://docs.continuum.io/anaconda/install.html#mac-install) to install Anaconda, 
+* Follow the [Anaconda install instructions for Mac OSX](http://docs.continuum.io/anaconda/install.html#mac-install) to install Anaconda, 
    if you haven't done so already. Also make sure you have kivy installed 
    (preferably via Kivy.app), of course.
 
-2. Create a new conda environment, specifying Cython v0.21 (since kivy doesn't 
+* Create a new conda environment, specifying Cython v0.21 (since kivy doesn't 
    support >0.21). Also install any other packages you want into that environment, 
    or get the whole shebang with anaconda itself:
 
    ``$ conda create -n kivy anaconda cython=0.21``
 
-3. Now, create a bootstrapping script in the same directory as the original kivy 
+* Now, create a bootstrapping script in the same directory as the original kivy 
    shell script. I called mine kivyconda, and simply duplicated then edited the 
    script:
    ```
@@ -48,8 +48,8 @@ else
 	exec python
 fi
 ```
-4. Finally, symlink your new script into `/usr/local/bin`, right next to the other kivy 
-   script:
+* Finally, symlink your new script into `/usr/local/bin`, right next to the other kivy 
+  script:
 
        $ ln -s /Applications/Kivy.app/Contents/Resources/kivyconda /usr/local/bin/kivyconda
 
