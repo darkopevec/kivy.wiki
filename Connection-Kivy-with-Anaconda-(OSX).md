@@ -10,15 +10,15 @@ However, using a method similar to the kivy shell script, we can bootstrap the k
    support >0.21). Also install any other packages you want into that environment, 
    or get the whole shebang with anaconda itself:
 
-       $ conda create -n kivy anaconda cython=0.21
+   ``$ conda create -n kivy anaconda cython=0.21``
 
 3. Now, create a bootstrapping script in the same directory as the original kivy 
    shell script. I called mine kivyconda, and simply duplicated then edited the 
    script:
-
-       $ cp /Applications/Kivy.app/Contents/Resources/script /Applications/Kivy.app/Contents/Resources/kivyconda
-       $ vi /Applications/Kivy.app/Contents/Resources/kivyconda
-
+   ```
+   $ cp /Applications/Kivy.app/Contents/Resources/script /Applications/Kivy.app/Contents/Resources/kivyconda
+   $ vi /Applications/Kivy.app/Contents/Resources/kivyconda
+   ```
    You want the final product to look something like this:
 ```bash
 #!/bin/bash
