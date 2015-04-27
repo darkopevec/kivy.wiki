@@ -35,7 +35,7 @@
 
 ## Kivy Apps on Google Play
 
-* [[Batty bird|https://play.google.com/store/apps/details?id=com.bmcd.battybird.www.battybird]]
+* [[Battybird|https://play.google.com/store/apps/details?id=com.bmcd.battybird.www.battybird]]
 * [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
