@@ -4,6 +4,14 @@ Setting up an IDE to use Kivy generally involves pointing it to the appropriate 
 
 If you have installed Kivy as you default Python interpreter, you can often just point your IDE to this interpreter and it should work.
 
+# List of Content
+
+ * [Setting up Kivy with PyCharm 4 on Windows](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-with-pycharm-4-on-windows)
+ * [Setting up Kivy 1.8 with PyCharm 4 on OS/X](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-18-with-pycharm-4-on-osx)
+ * [Setting up Kivy 1.9.0 with PyCharm 4.5 EAP on OS X 10.10.3](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-190-with-pycharm-45-eap-on-os-x-10103)
+ * [KV Lang Auto-completion and Highlighting](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#kv-lang-auto-completion-and-highlighting)
+ * [Other IDE's](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#other-ides)
+
 ## Setting up Kivy with PyCharm 4 on Windows
  1. Go to where you placed the [Kivy for Windows package](http://kivy.org/docs/installation/installation-windows.html).
  1. Create a copy of kivy.bat named python.bat
@@ -24,7 +32,7 @@ If "invalid output format" will appear, you can safely ignore it.
 3.  Add entries for the several required variables.
 ![required enviornment variables](https://cloud.githubusercontent.com/assets/159998/5813513/aad293c6-a033-11e4-9779-11c0bb5bf903.png)
 
-4.  If you have a non-standard installation, you can get the updated environment variables by running the kivy script interactively:
+4.  If you have a non-standard installation, you can get the updated environment variables by running the kivy script interactively:  
 ![example using kivy shell](https://cloud.githubusercontent.com/assets/159998/5813631/50fa9b3a-a035-11e4-99ce-9770ae8e5de3.png)
 
 ## Setting up Kivy 1.9.0 with PyCharm 4.5 EAP on OS X 10.10.3
@@ -45,26 +53,37 @@ We'll check this in a later step.
 
 0. Configure a Project Interpreter
 
-    Start PyCharm.  
-Close any project you may have open (`File->Close Project`).  
-At the bottom of the _Welcome screen_, choose `Configure -> Preferences`. (Alternatively, press
-`CMD-,`).  
-In the _Default Preferences_ window, choose `Default Project -> Project Interpreter`.  
+    * Start PyCharm.
+
+    * Close any project you may have open (`File->Close Project`).
+
+    * At the bottom of the _Welcome screen_, choose `Configure -> Preferences`. (Alternatively, press
+`CMD-,`).
+
+    * In the _Default Preferences_ window, choose `Default Project -> Project Interpreter`.  
 Click the `clog` icon in the upper right corner, and in the drop-down list, choose `More...`  
-In the _Project Interpreters_ window, click the `plus` icon, and in the drop-down list, choose `Add Local`.  
-In the _Select Python Interpreter_ window, delete the path of the currently selected python interpreter (in my case, this was /usr/bin/python) and navigate to /Applications/Kivy.app/Contents/Resources/python. Or copy that path into the address bar.  
-Click `OK` to close the _Select Python Interpreter_ window.  
-Optional: give the interpreter a nicer name, by clicking the `pencil` icon in the _Project Interpreters_ window: in the _Edit Python Interpreter_ window's `Name` field, add 'KIVY' between 'Python' and '2.7.6'. This will make the kivy interpreter more easily recognizable later on.  
-Click `OK` to close the _Project Interpreters_ window.
-Click `Apply` at the bottom of the _Default Preferences_ window.  
-Click `OK` to close the _Default Preferences_ window.
+In the _Project Interpreters_ window, click the `plus` icon, and in the drop-down list, choose `Add Local`.
+
+    * In the _Select Python Interpreter_ window, delete the path of the currently selected python interpreter (in my case, this was /usr/bin/python) and navigate to (or copy that path into the address bar): 
+
+    ```
+    /Applications/Kivy.app/Contents/Resources/python
+    ```
+    * Click `OK` to close the _Select Python Interpreter_ window.  
+Optional: give the interpreter a nicer name, by clicking the `pencil` icon in the _Project Interpreters_ window: in the _Edit Python Interpreter_ window's `Name` field, add 'KIVY' between 'Python' and '2.7.6'. This will make the kivy interpreter more easily recognizable later on.
+
+    * Click `OK` to close the _Project Interpreters_ window.
+
+    * Click `Apply` at the bottom of the _Default Preferences_ window.  
+
+    * Click `OK` to close the _Default Preferences_ window.
 
 0. Set the interpreter of your project
 
-    Either open a project you already created, or create a new one. Here, I will create a new one (a Pure Python project).  
-In the pane that appears after choosing `New Project`, in the drop-down list that accompanies the `Interpreter` field, select the KIVY interpreter we created in the preceding step.  
+    * Either open a project you already created, or create a new one. Here, I will create a new one (a Pure Python project).  
+    * In the pane that appears after choosing `New Project`, in the drop-down list that accompanies the `Interpreter` field, select the KIVY interpreter we created in the preceding step.  
 Click the `Create` button.  
-If you chose to open an existing project: open up the `PyCharm-EAP->Preferences...` menu in the main menu (or use `CMD-,`); in the _Preferences_ window choose `Project: *your_existing_project*->Project Interpreter` and use the drop-down list to select the KIVY interpreter. Click `Apply` and then click `OK`. 
+    * If you chose to open an existing project: open up the `PyCharm-EAP->Preferences...` menu in the main menu (or use `CMD-,`); in the _Preferences_ window choose `Project: *your_existing_project*->Project Interpreter` and use the drop-down list to select the KIVY interpreter. Click `Apply` and then click `OK`. 
 
 0. Check that auto-complete works
 
@@ -74,11 +93,16 @@ If you chose to open an existing project: open up the `PyCharm-EAP->Preferences.
 0. Configure a Run/Debug configuration
 
     From the main menu bar of PyCharm, choose `Run->Edit Configurations...`  
-In the _Run/Debug Configurations_, click the `plus` icon (or, use the keyboard shortcut `CMD-N`), and choose `Python` from the drop-down list to create a new configuration.  
+
+    * In the _Run/Debug Configurations_, click the `plus` icon (or, use the keyboard shortcut `CMD-N`), and choose `Python` from the drop-down list to create a new configuration.  
 Note that the `Python interpreter` field already shows the KIVY interpreter filled in.  
-Fill out the `Name`, `Script`, and other fields you would normally need to fill.  
-Click the `ellipsis` icon (...) that accompanies the `Environment variables` field.  
-In the _Environment Variables_ field, use the `plus` icon or `CMD-N` keyboard short-cut to add the following environment variables -- as found in `/Applications/Kivy.app/Contents/Resources/script` -- (you can copy the whole block and paste it with the `clipboard` icon):
+
+    * Fill out the `Name`, `Script`, and other fields you would normally need to fill. 
+ 
+    * Click the `ellipsis` icon (...) that accompanies the `Environment variables` field.  
+
+    * In the _Environment Variables_ field, use the `plus` icon or `CMD-N` keyboard short-cut to add the following environment variables -- as found in `/Applications/Kivy.app/Contents/Resources/script` -- (you can copy the whole block and paste it with the `clipboard` icon):
+
  ```
 PYTHONPATH=/Applications/Kivy.app/Contents/Resources/kivy:${PYTHONPATH}
 GST_PLUGIN_SCANNER=/Applications/Kivy.app/Contents/Resources/gst-plugin-scanner
@@ -94,7 +118,7 @@ Note: because of the link we created in the `site-packages` folder, I think the 
 Note: I filed an issue with respect to seemingly non-existing `${SCRIPT_PATH}/lib` folder usage  
 Note: I'm not sure if `KIVY_HOME` is somehow overridden to be `${USER}/.kivy` where I find my Kivy configuration settings and log files.
 
-    Finally click the `Apply` button and then the `OK` button in the _Run/Debug Configurations_ window.
+    * Finally click the `Apply` button and then the `OK` button in the _Run/Debug Configurations_ window.
 
 ## KV Lang Auto-completion and Highlighting
 
