@@ -111,13 +111,13 @@ class RootWidget(GridLayout):
         self.remove_widget(self.but_1)
 
         # Update a widget property.
-        self.lab_1.text = " ".join(['The UI remains responsive while the',
-        'second thread is running.'])
+        self.lab_1.text = ('The UI remains responsive while the '
+                           'second thread is running.')
 
         # Create and add a new widget.
         anim_bar = Factory.AnimWidget()
         self.anim_box.add_widget(anim_bar)
-        
+
         # Animate the added widget.
         anim = Animation(opacity=0.3, width=100, duration=0.6) 
         anim += Animation(opacity=1, width=400, duration=0.8)
@@ -130,9 +130,9 @@ class RootWidget(GridLayout):
 
     @mainthread
     def stop_test(self):
-        self.lab_1.text = " ".join([
-        'Second thread exited, a new thread has started. Close the app to exit',
-        'the new thread and stop the main process.'])
+        self.lab_1.text = ('Second thread exited, a new thread has started. '
+                           'Close the app to exit the new thread and stop '
+                           'the main process.')
 
         self.lab_2.text = str(int(self.lab_2.text) + 1)
 
