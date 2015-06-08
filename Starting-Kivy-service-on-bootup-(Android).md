@@ -8,9 +8,9 @@ We need to listen to the boot complete event in Android, so your build must have
 
 A BroadcastReceiver is required to listen to this event.  As there is no way that I know of for the build to input such a receiver in the AndroidManifest.xml , you need to alter AndroidManifest.tmpl.xml with the following as a direct child of <application>:
 
-<receiver android:name=".MyBroadcastReceiver" android:enabled="true" >
-    <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>
-</receiver>
+`<receiver android:name=".MyBroadcastReceiver" android:enabled="true" >`
+    `<intent-filter><action android:name="android.intent.action.BOOT_COMPLETED" /></intent-filter>`
+`</receiver>`
 
 then build will output it into AndroidManifest.xml anyways.  Note the "." in front of "MyBroadcastReceiver" tells java that it belongs to the package in question.
 
