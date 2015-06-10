@@ -3,7 +3,7 @@
 **[[The Gallery|http://kivy.org/#gallery]]**
 
 * [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
-* [[Yeco|https://www.youtube.com/watch?v=KxkxRKY2Z4M]] by Graham Comerford (broken link)
+* [[Yeco|https://www.youtube.com/watch?v=KxkxRKY2Z4M]] by [[Graham Comerford|http://www.multitouchmusic.com]]
 * [[Processcraft|http://showgen.com/]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
 * TicTacTouch by Dominique Burnand and Livio Conzett
 * [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
