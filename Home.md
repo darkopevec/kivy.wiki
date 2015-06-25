@@ -54,6 +54,13 @@ This section contains internal notes for the Kivy devs.
 * [[Building Portable Package]]
 * [[Release Checklist]]
 
+# Hardware Compatibility List and known issues
+
+This section Lists Hardware with known issues with kivy
+
+* [[Windows Mobile(arm)]]
+* [[Ubuntu Tuch Mobile OS]]
+
 # Lastly
 
 The information here is not exhaustive but provides a brief overview of the Kivy landscape. If you know of any other good resources that should be added, please let us know! Oh, and enjoy Kivy!
