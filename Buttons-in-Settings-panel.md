@@ -38,7 +38,7 @@ class SettingButtons(SettingItem):
 
 2) Register new class to settings widget
 
-```
+```py
 #!python
 
         Setting = Settings()
