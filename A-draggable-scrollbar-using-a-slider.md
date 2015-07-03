@@ -1,4 +1,4 @@
-##Summary
+##Summary 
 A Draggable Scrollbar using a Slider
 
 * *author: Crust3*
