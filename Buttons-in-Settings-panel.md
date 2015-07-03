@@ -12,7 +12,7 @@ I would like to share a short snippet, if you need buttons in the settings dialo
 
 1) We need to have a new class based on SettingItem
 
-```
+```py
 #!python
 
 from kivy.uix.settings      import SettingItem
