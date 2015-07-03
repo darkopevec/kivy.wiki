@@ -12,7 +12,7 @@ A Draggable Scrollbar using a Slider
 
 ####DraggableScrollbar.py
 
-```
+```py
 #!python
 import kivy
 kivy.require('1.5.1')
