@@ -47,7 +47,7 @@ class SettingButtons(SettingItem):
 
 3) Define Buttons in the the json string
 
-```
+```py
 #!python
 {"type": "buttons","title": "$lvar(565)","desc": "$lvar(566)","section": "$var(InterfaceConfigSection)","key": "configchangebuttons","buttons":[{"title":"Add","id":"button_add"},{"title":"Del","id":"button_delete"},{"title":"Rename","id":"button_rename"}]}
 ```
