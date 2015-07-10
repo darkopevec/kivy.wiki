@@ -11,7 +11,7 @@ We are making this widget in top of FloatLayout.
 
 ## Usage
 
-```
+```python
 #!python
 from fbofloatlayout import FboFloatLayout
 
@@ -35,7 +35,7 @@ Animation(alpha=1.0).start(layout)
 
 #### fbofloatlayout.py
 
-```
+```python
 #!python
 
 __all__ = ('FboFloatLayout', )
