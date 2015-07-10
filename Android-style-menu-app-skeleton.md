@@ -8,7 +8,7 @@ Code skeleton to implement an Android app with kivy's *ActionBar* and side panel
 ## Files
 
 #### main.py
-```
+```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-#
 #-------------------------------------------------------------------------------
@@ -172,7 +172,7 @@ if __name__ == '__main__':
 
 ```
 #### androidapp.kv
-```
+```python
 #:kivy 1.8.0
 
 <SidePanel>:
