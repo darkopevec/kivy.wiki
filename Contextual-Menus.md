@@ -12,7 +12,7 @@ A scrolling contextual menu similar to traditional contextual Menus
 ## Files 
 
 #### test.py
-```
+```python
 #!python
 #!/usr/bin/env python
 from kivy.app import App
