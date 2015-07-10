@@ -12,7 +12,7 @@ I would like to share a short snippet, if you need buttons in the settings dialo
 
 1) We need to have a new class based on SettingItem
 
-```
+```python
 #!python
 
 from kivy.uix.settings      import SettingItem
@@ -38,7 +38,7 @@ class SettingButtons(SettingItem):
 
 2) Register new class to settings widget
 
-```
+```python
 #!python
 
         Setting = Settings()
@@ -47,7 +47,7 @@ class SettingButtons(SettingItem):
 
 3) Define Buttons in the the json string
 
-```
+```python
 #!python
 {"type": "buttons","title": "$lvar(565)","desc": "$lvar(566)","section": "$var(InterfaceConfigSection)","key": "configchangebuttons","buttons":[{"title":"Add","id":"button_add"},{"title":"Del","id":"button_delete"},{"title":"Rename","id":"button_rename"}]}
 ```
