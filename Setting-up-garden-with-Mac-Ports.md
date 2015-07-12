@@ -7,4 +7,8 @@ So, assuming that you've install python and kivy...
 `sudo /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/garden install graph`<br>
 
 
-Note: there is now a kivy package in macports, but kivy 1.9.0 is not compatible with cython 0.22 Since I already had an older cython installed, I tried re-activating it with: `sudo port activate py27-cython @0.21.2_0`
+Note: there is now a kivy package in macports, but kivy 1.9.0 is not compatible with python 0.22
+  * [https://github.com/kivy/kivy/issues/2805]
+  * [http://stackoverflow.com/questions/30007147/kivy-is-not-compitable-with-cython]
+ 
+Since I already had an older cython installed, I tried re-activating it with: `sudo port activate py27-cython @0.21.2_0`
