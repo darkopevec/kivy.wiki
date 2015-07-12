@@ -56,9 +56,9 @@ This section contains internal notes for the Kivy devs.
 
 # Hardware Compatibility List and known issues
 
-This section Lists Hardware with known issues with kivy
+This section lists hardware with known issues with kivy.
 
-* [[Windows Mobile(arm)]]
+* [[Windows Mobile (ARM)]]
 * [[Ubuntu Tuch Mobile OS]]
 
 # Lastly
