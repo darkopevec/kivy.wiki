@@ -59,7 +59,7 @@ This section contains internal notes for the Kivy devs.
 This section lists hardware with known issues with kivy.
 
 * [[Windows Mobile (ARM)]]
-* [[Ubuntu Tuch Mobile OS]]
+* [[Ubuntu Touch]]
 
 # Lastly
 
