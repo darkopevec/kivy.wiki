@@ -84,7 +84,7 @@
 * [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]
 * [[Chess intuition|https://play.google.com/store/apps/details?id=com.logiqub.chessintuition]]
 * [[Battybird|https://play.google.com/store/apps/details?id=com.bmcd.battybird.www.battybird]]: A flappy bird clone that will frustrate you into ecstasy
-* [[Tap the Highest|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
+* [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
