@@ -86,7 +86,7 @@
 * [[Battybird|https://play.google.com/store/apps/details?id=com.bmcd.battybird.www.battybird]]: A flappy bird clone that will frustrate you into ecstasy
 * [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 * [[Don't Zapp The Fly|https://play.google.com/store/apps/details?id=org.greenbyte.dontzappthefly]]: Use the accelerometer to pass the incoming electric arcs ( tough game:) ).
-* [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: Over 30 types of alien ships scattered over 6 hardcore areas and 6 waves on each area plus an encounter with a different mothership in every area with custom weapons and attack modes.
+* [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
