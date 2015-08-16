@@ -110,7 +110,7 @@
 * [[Alamot's Matchstick Puzzles: Free Windows Demo|http://www.mediafire.com/download/wecz0canu537kc9/demo_setup.zip]]
 * [[37.6: A Strategic Game of Dice Placement|https://github.com/spillz/37.6]]: An electronic version of Artem Borovkov's 37.6
 * [[ELiDE: the Extensible Development Environment for the Life Simulator Engine|https://github.com/LogicalDash/LiSE]]: a visual editor for an engine for simulation games, which uses a rules engine to manipulate a graph based world model
-* [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: : Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
+* [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
 
 
 ## Videos of more Kivy Projects we found on YouTube
