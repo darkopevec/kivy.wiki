@@ -88,7 +88,6 @@
 * [[Don't Zapp The Fly|https://play.google.com/store/apps/details?id=org.greenbyte.dontzappthefly]]: Use the accelerometer to pass the incoming electric arcs ( tough game:) ).
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[Color Smash|https://play.google.com/store/apps/details?id=org.paarthri.colorsmash]]: A game of reflexes in which you need to tap green tiles while avoiding blue ones.
-* [[
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
