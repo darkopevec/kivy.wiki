@@ -110,6 +110,7 @@
 * [[37.6: A Strategic Game of Dice Placement|https://github.com/spillz/37.6]]: An electronic version of Artem Borovkov's 37.6
 * [[ELiDE: the Extensible Development Environment for the Life Simulator Engine|https://github.com/LogicalDash/LiSE]]: a visual editor for an engine for simulation games, which uses a rules engine to manipulate a graph based world model
 * [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
+* [[Liatris|http://liatris.org]]:  A robotic, open-source project that determines any object’s exact pose and identity using a touch screen and RFID reader. It's primarily programmed in ROS, Kivy and Python.
 
 
 ## Videos of more Kivy Projects we found on YouTube
@@ -120,3 +121,4 @@
 * [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vTvf1cEf_TE&hd=1]]
 * [[Alexander Taylor's Kivy Crash Courses|http://www.youtube.com/user/kivycrashcourse/videos]]
 * [[Kivy tutorials by Brian McDermott(work in progress)|https://www.youtube.com/playlist?list=PLsmvQrVhKi6KeqrhqHZIaDiRqazt5_aia]]
+* [[Kivy powering a robot|https://www.youtube.com/watch?v=d_4yvNPyZpg]]
