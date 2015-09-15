@@ -35,7 +35,7 @@
 
 ## Kivy Apps on Google Play
 
-* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:TECHnHACK Production
+* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]: by TECHnHACK Production
 * [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
