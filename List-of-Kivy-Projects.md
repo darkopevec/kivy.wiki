@@ -89,6 +89,7 @@
 * [[Don't Zapp The Fly|https://play.google.com/store/apps/details?id=org.greenbyte.dontzappthefly]]: Use the accelerometer to pass the incoming electric arcs ( tough game:) ).
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[Color Smash|https://play.google.com/store/apps/details?id=org.paarthri.colorsmash]]: A game of reflexes in which you need to tap green tiles while avoiding blue ones.
+* [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
@@ -97,7 +98,7 @@
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
-
+* [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
 ## More Software Created Using Kivy
 
 * [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
