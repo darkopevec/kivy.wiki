@@ -124,3 +124,4 @@
 * [[Alexander Taylor's Kivy Crash Courses|http://www.youtube.com/user/kivycrashcourse/videos]]
 * [[Kivy tutorials by Brian McDermott(work in progress)|https://www.youtube.com/playlist?list=PLsmvQrVhKi6KeqrhqHZIaDiRqazt5_aia]]
 * [[Kivy powering a robot|https://www.youtube.com/watch?v=d_4yvNPyZpg]]
+* [[Using Kivy with the official Raspberry Pi Touch Display|https://github.com/mrichardson23/rpi-kivy-screen]]
