@@ -102,7 +102,7 @@ class RootWidget(GridLayout):
         # Remove some widgets and update some properties in the main thread
         # by decorating the called function with @mainthread.
         self.stop_test()
-        
+
         # Start a new thread with an infinite loop and stop the current one.
         threading.Thread(target=self.infinite_loop).start()
 
@@ -119,7 +119,7 @@ class RootWidget(GridLayout):
         self.anim_box.add_widget(anim_bar)
 
         # Animate the added widget.
-        anim = Animation(opacity=0.3, width=100, duration=0.6) 
+        anim = Animation(opacity=0.3, width=100, duration=0.6)
         anim += Animation(opacity=1, width=400, duration=0.8)
         anim.repeat = True
         anim.start(anim_bar)
