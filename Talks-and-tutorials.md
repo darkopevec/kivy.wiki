@@ -17,6 +17,7 @@
 * [Developing with Kivy and Python](http://www.youtube.com/watch?v=tyuBeNmnKcc) by Andreas Schreiber at DroidCon 2013
 * [Programming Mobile Apps with Python](https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python) by Andreas Schreiber for EuroPython 2012
 Don't hesitate to add to the list by clicking the edit button at the bottom
+*[Our Journey to Kivy](https://www.youtube.com/watch?v=Nn5Mms4oyGM) by Richard Larkin at PyConZA, 2013
 
 ##
 ##Comments
