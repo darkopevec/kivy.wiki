@@ -1,23 +1,41 @@
-**Note**: This guide was tested only with the provided sample app, you may need to add third-party modules to ```dependencies.py```, if Nuitka does not detect them (usually when hidden imports are used). Data files are not copied, those should be manually added to the resulting ```main.dist``` folder.
+## NOTE
+This guide was tested only with the provided sample app, you may need
+to add, remove or uncomment modules in `dependencies.py` for your own app,
+if Nuitka does not detect them (usually when hidden imports are used).
+Data files and some DLLs are not copied over, those should be manually added
+to the resulting `main.dist` folder.
 
 ## Preparing the environment
 
-Download the [Portable Kivy Package](http://kivy.org/downloads/1.8.0/Kivy-1.8.0-py3.3-win32.zip) for Windows.
-When using a custom Kivy setup, make sure that Python 3.3 is used, the current version of Nuitka may have certain bugs, when using Python 3.4.
+SCons (used by Nuitka) is not compatible with Python 3, installing
+[Python 2.7](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi)
+is necessary, preferably to `C:\Python27`.
 
-SCons (used by Nuitka) is not compatible with Python 3, installing [Python 2.7](https://www.python.org/ftp/python/2.7.8/python-2.7.8.msi) is needed, preferably to ```C:\Python27```.
+MinGW or Visual Studio can be used as a compiler, MinGW being included by
+default in the Kivy SDK.
+When using [Visual Studio Community 2015](https://www.visualstudio.com/products/visual-studio-community-vs),
+the C++ tools must be selected at installation time.
 
-Due to some bugs which appear after compilation (recently fixed), Kivy must be updated to the development version. For a guide, follow: [Use development Kivy](http://kivy.org/docs/installation/installation-windows.html#use-development-kivy).
+Download the
+[Kivy SDK](http://kivy.org/downloads/1.9.0/Kivy-1.9.0-py3.4-win32-x86.exe)
+for Windows.
 
-Visual Studio will be used as a compiler, disabling the console with ```--windows-disable-console``` while using MinGW as a backend will make the compiled app crash. Nuitka (0.5.4.3) recommends the latest version, so install [Visual Studio Express 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40787).
+Updating Kivy to the development version is recommended, for a guide follow:
+[Use development Kivy](http://kivy.org/docs/installation/installation-windows.html#use-development-kivy).
 
-Install [Nuitka 0.5.4.3 Python3.3 32 bit MSI](http://nuitka.net/releases/Nuitka-5.1.43.win32.py33.msi), point it to the right Python folder (like ```C:\Kivy-1.8.0-py3.3-win32\Python33\```). 
+Launch `kivy.bat`, which is located in the Kivy SDK, and install Nuitka:
+```
+pip install nuitka
+```
 
 ## Preparing the app
 
-A compiled app with disabled console will only run if ```stdin```, ```stdout``` and ```stderr``` are redirected. The ```KIVY_DATA_DIR``` environment variable should be also set, otherwise Kivy will not find some of its asssets.
+The compiled app with disabled console will only run if `stdin`, `stdout` and
+`stderr` are redirected. The ```KIVY_DATA_DIR``` environment variable should be
+also set, otherwise Kivy will not find some of its asssets.
 
-The following sample app will be packaged in this guide, call the ```prep_win_standalone``` function the same way at the start of your ```main.py```:
+The following sample app will be packaged in this guide, call the
+`prep_win_standalone` function the same way at the start of your `main.py`:
 ```python
 import sys
 from os import environ
@@ -73,13 +91,18 @@ if __name__ == '__main__':
 
 ```
 
-Create ```dependencies.py``` in the folder where ```main.py``` is located, and add the following imports to it (you may need to add/remove some modules, depending on your app's needs):
+Create `dependencies.py` in the folder where `main.py` is located, and add the
+following imports to it:
 ```python
-import pygame.event
-#import pygame.video
-import pygame.image
-import pygame.display
-import pygame
+# uncomment this if you need to package pygame
+# import pygame
+# import pygame.event
+# import pygame.video
+# import pygame.image
+# import pygame.display
+# import pygame
+
+# external modules
 import kivy.cache
 import kivy.atlas
 import kivy.network
@@ -88,6 +111,7 @@ import kivy.lib.osc
 import kivy.lib.osc.OSC
 import kivy.lib.osc.oscAPI
 import kivy.lib.mtdev
+import kivy.lib.sdl2
 import kivy.factory_registers
 import kivy.input.recorder
 import kivy.input.providers
@@ -99,8 +123,9 @@ import kivy.input.providers.wm_pen
 import kivy.input.providers.hidinput
 import kivy.input.providers.linuxwacom
 import kivy.input.providers.mactouch
-import kivy.input.providers.mouse
 import kivy.input.providers.mtdev
+
+# compiled modules
 import kivy.event
 import kivy.graphics.buffer
 import kivy.graphics.c_opengl_debug
@@ -111,66 +136,91 @@ import kivy.graphics.instructions
 import kivy.graphics.opengl
 import kivy.graphics.opengl_utils
 import kivy.graphics.shader
-import kivy.graphics.stencil_instructions
+import kivy.graphics.stenctil_instructions
 import kivy.graphics.texture
 import kivy.graphics.transformation
 import kivy.graphics.vbo
 import kivy.graphics.vertex
 import kivy.graphics.vertex_instructions
+import kivy.graphics.tesselator
+import kivy.graphics.svg
 import kivy.properties
-import kivy.core.audio.audio_gstplayer
-import kivy.core.audio.audio_pygst
-import kivy.core.audio.audio_sdl
-import kivy.core.audio.audio_pygame
-import kivy.core.camera.camera_avfoundation
-import kivy.core.camera.camera_pygst
-import kivy.core.camera.camera_opencv
-import kivy.core.camera.camera_videocapture
-import kivy.core.clipboard.clipboard_android
-import kivy.core.clipboard.clipboard_pygame
-import kivy.core.clipboard.clipboard_dummy
-import kivy.core.image.img_imageio
-import kivy.core.image.img_tex
-import kivy.core.image.img_dds
-import kivy.core.image.img_pygame
-import kivy.core.image.img_pil
-import kivy.core.image.img_gif
-import kivy.core.spelling.spelling_enchant
-import kivy.core.spelling.spelling_osxappkit
-import kivy.core.text.text_pygame
-import kivy.core.text.text_sdlttf
-import kivy.core.text.text_pil
-import kivy.core.video.video_gstplayer
-import kivy.core.video.video_pygst
-import kivy.core.video.video_ffmpeg
-import kivy.core.video.video_pyglet
-import kivy.core.video.video_null
-#import kivy.core.window.window_egl_rpi
-import kivy.core.window.window_pygame
-#import kivy.core.window.window_sdl
-#import kivy.core.window.window_x11
+
+# core
+# import kivy.core.audio.audio_gstplayer
+# import kivy.core.audio.audio_pygst
+import kivy.core.audio.audio_sdl2
+# import kivy.core.audio.audio_pygame
+# import kivy.core.camera.camera_avfoundation
+# import kivy.core.camera.camera_pygst
+# import kivy.core.camera.camera_opencv
+# import kivy.core.camera.camera_videocapture
+import kivy.core.clipboard.clipboard_sdl2
+# import kivy.core.clipboard.clipboard_android
+# import kivy.core.clipboard.clipboard_pygame
+# import kivy.core.clipboard.clipboard_dummy
+# import kivy.core.image.img_imageio
+# import kivy.core.image.img_tex
+# import kivy.core.image.img_dds
+import kivy.core.image.img_sdl2
+# import kivy.core.image.img_pygame
+# import kivy.core.image.img_pil
+# import kivy.core.image.img_gif
+# import kivy.core.spelling.spelling_enchant
+# import kivy.core.spelling.spelling_osxappkit
+import kivy.core.text.text_sdl2
+# import kivy.core.text.text_pygame
+# import kivy.core.text.text_sdlttf
+# import kivy.core.text.text_pil
+# import kivy.core.video.video_gstplayer
+# import kivy.core.video.video_pygst
+# import kivy.core.video.video_ffmpeg
+# import kivy.core.video.video_pyglet
+# import kivy.core.video.video_null
+import kivy.core.window.window_sdl2
+# import kivy.core.window.window_egl_rpi
+# import kivy.core.window.window_pygame
+# import kivy.core.window.window_sdl
+# import kivy.core.window.window_x11
+
 ```
 
-## Packaging
-
-Launch ```kivy.bat```, which is located in the portable Kivy package. Go to your application directory, assuming your app (including ```main.py```) is in ```C:\test_app\```, issue the following command:
+Launch `kivy.bat` and go to your application directory, assuming your app
+(including `main.py`) is in `C:\test_app\`:
 ```
 cd "C:\test_app\"
 ```
 
-Set the Visual Studio paths (verify that the file path exists, it may differ, depending on the VS or Windows version):
+## Packaging with Visual Studio
+
+Set the Visual Studio paths (verify that the file path exists, it may differ,
+depending on the VS or Windows version):
 
 ```sh
-"C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall" x86
+"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall" x86
 ```
 
-Start packaging (```--msvc``` may be changed, depending on your VS version):
+Start packaging (the `--msvc` version may be changed):
 ```sh
-nuitka --msvc=12.0 --python-version=3.3 --recurse-plugins=dependencies.py --standalone --windows-disable-console --remove-output main.py
+nuitka --msvc=14.0 --python-version=3.4 --recurse-plugins=dependencies.py --standalone --windows-disable-console --remove-output main.py
 ```
 
-After the compilation is done (it may take several minutes), a folder called ```main.dist``` will be created in the app directory, holding your compiled Kivy app, with its dependencies.
+## Packaging with MinGW
 
-Grab Kivy's ```data``` folder from the local Kivy package or from [Github](https://github.com/kivy/kivy/tree/master/kivy/data), and copy it to the ```main.dist``` folder.
+```sh
+nuitka --mingw --python-version=3.4 --recurse-plugins=dependencies.py --standalone --windows-disable-console --remove-output main.py
+```
 
-That's it, your application can be distributed by sharing ```main.dist``` (it can be renamed to your app's name).
+## Copying assets and SDL2 dependencies
+
+After the compilation is done (it may take several minutes), a folder named
+`main.dist` will be created in the app directory, holding your compiled Kivy
+app, with its dependencies.
+
+Grab Kivy's `data` directory from `<Kivy SDK path>\kivy\kivy` or from
+[Github](https://github.com/kivy/kivy/tree/master/kivy), and copy it to the
+`main.dist` folder. Also copy all the DLLs located at
+`<Kivy SDK path>\SDL2\bin` into `main.dist`.
+
+That's it, your application can be distributed by sharing the `main.dist`
+folder.
