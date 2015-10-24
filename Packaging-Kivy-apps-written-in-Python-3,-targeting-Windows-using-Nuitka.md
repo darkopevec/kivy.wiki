@@ -217,8 +217,8 @@ After the compilation is done (it may take several minutes), a folder named
 `main.dist` will be created in the app directory, holding your compiled Kivy
 app, with its dependencies.
 
-Grab Kivy's `data` directory from `<Kivy SDK path>\kivy\kivy` or from
-[Github](https://github.com/kivy/kivy/tree/master/kivy), and copy it to the
+Grab Kivy's `data` directory from `<Kivy SDK path>\kivy\kivy\data` or from
+[Github](https://github.com/kivy/kivy/tree/master/kivy/data), and copy it to the
 `main.dist` folder. Also copy all the DLLs located at
 `<Kivy SDK path>\SDL2\bin` into `main.dist`.
 
