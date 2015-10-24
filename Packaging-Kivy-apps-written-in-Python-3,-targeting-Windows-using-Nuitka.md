@@ -1,4 +1,4 @@
-## NOTE
+## Note
 This guide was tested only with the provided sample app, you may need
 to add, remove or uncomment modules in `dependencies.py` for your own app,
 if Nuitka does not detect them (usually when hidden imports are used).
