@@ -1,7 +1,7 @@
 ## Kivy Video Tutorials
 
 * [kivy interactive sandbox](http://www.youtube.com/watch?v=S2sFqFGDu1k) by tshirtman
-* [tutorial by](http://www.youtube.com/watch?v=fc1GZXRWy_A) by Zogg
+* [tutorial ](http://www.youtube.com/watch?v=fc1GZXRWy_A) by Zogg
 * [tutorial(link missing)] by Ernesto Rico
 * [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge
 * [talks given](http://kivy.org/#aboutus) by the Kivy Team
