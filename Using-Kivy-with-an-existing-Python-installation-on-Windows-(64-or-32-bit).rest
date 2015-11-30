@@ -1,3 +1,6 @@
+**DEPRECATED**: Kivy wheels are available starting version 1.9.1.
+
+
 As an alternative to downloading the kivy distribution zip file, you can
 install the kivy requirements into an existing 32 or 64 bit Python installation.
 
