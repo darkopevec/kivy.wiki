@@ -53,7 +53,7 @@ Builder.load_string('''
 
 class RootWidget(TabbedPanel):
 
-    mnager = ObjectProperty(None)
+    manager = ObjectProperty(None)
 
     def switch_to(self, header):
         # set the Screen manager to load  the appropriate screen
