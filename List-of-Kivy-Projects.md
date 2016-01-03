@@ -35,24 +35,24 @@
 
 ## Kivy Apps on Google Play
 
-* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]: by TECHnHACK Production
-* [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]
-* [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]
-* [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]
-* [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]
+* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by TECHnHACK Production
+* [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]: a python version of the game 2048
+* [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]:  game that aims at enhancing the visual perception and processing of simple arithmetic concepts
+* [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]: just another gem game
+* [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[BA Financial Calculator| https://play.google.com/store/apps/details?id=org.bacalfree.bacalfree]]
-* [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]
-* [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]
+* [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]: Game of inductive reasoning similar to Zendo
+* [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]: A warhammer mathhammer app, which works out the odds of which unit will win when fighting
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
 * [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
 * [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
-* [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]
+* [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]: Tool for annotation of images with ground truth that can later be used for machine learning.
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
 * [[Memo Robots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
-* [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]
-* [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]
-* [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]
+* [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]: This is an app to help you figure out what you really want out of any given situation, by having a clear overview of the problem
+* [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]:
+* [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]: match-3 gameplay distilled to its core
 * [[Exn Scientific Calculator|https://play.google.com/store/apps/details?id=com.motaj.exnscf]]
 * [[Exn Molecular Weight Calc|https://play.google.com/store/apps/details?id=com.motaj.mwcf]]
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
