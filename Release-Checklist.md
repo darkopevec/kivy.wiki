@@ -77,3 +77,7 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 ```
 1. `./build.py --package org.kivy.pygame --name "Kivy Launcher" --version 1.9.1.0 --launcher --icon templates/launcher-icon.png --presplash templates/launcher-presplash.jpg --sdk 19 --minsdk 8 --permission INTERNET --permission BLUETOOTH --permission ACCESS_COARSE_LOCATION --permission ACCESS_FINE_LOCATION --permission RECORD_AUDIO --permission VIBRATE --manifest-extra kivylauncher-manifestextra.xml release`
 1. Sign the `bin/KivyLauncher-1.9.1.0-release.apk` (tito only: `marketrelease bin/KivyLauncher-1.9.1.0`)
+
+## Syncing
+
+After everything is loaded on gdrive, run the `kivy-sync` command on the server to sync gdrive with the server.
