@@ -91,6 +91,7 @@
 * [[Color Smash|https://play.google.com/store/apps/details?id=org.paarthri.colorsmash]]: A game of reflexes in which you need to tap green tiles while avoiding blue ones.
 * [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[Roots|https://play.google.com/store/apps/details?id=fr.univlille3.roots]]: Re-discover hidden content of old book under glass (Exhibition application using image recognition/moodstocks). 
+* [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 
 ## Kivy Apps in the Apple App Store
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
