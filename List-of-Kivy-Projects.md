@@ -93,7 +93,9 @@
 * [[Roots|https://play.google.com/store/apps/details?id=fr.univlille3.roots]]: Re-discover hidden content of old book under glass (Exhibition application using image recognition/moodstocks). 
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
+
 ## Kivy Apps in the Apple App Store
+
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
