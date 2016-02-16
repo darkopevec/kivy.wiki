@@ -10,6 +10,8 @@ The background images for all the Kivy widgets are all pulled from the png file 
 
 The 'defaulttheme-0.png' is used together with the `<KIVY_DATA_DIR>/style.kv` file to apply the complete style - bitmaps and drawing instructions. This means that by altering these files, you can customize the look of your user interface.
 
+As an alternative to replacing these files, you can create your own versions and use the [resource_add_path](https://kivy.org/docs/api-kivy.resources.html) function so Kivy uses them in preference to the defaults.
+
 ## Pros
 * Simple to implement
 * Guaranteed compatibility (assuming no broken kv!)
