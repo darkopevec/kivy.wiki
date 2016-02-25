@@ -119,12 +119,11 @@
 * [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
 * [[Liatris|http://liatris.org]]:  A robotic, open-source project that determines any object’s exact pose and identity using a touch screen and RFID reader. It's primarily programmed in ROS, Kivy and Python.
 * [[Kivy 3D GUI|https://github.com/kpiorno/kivy3dgui]]: A pure Kivy library to display and interact with Kivy widgets in a 3D mesh.
-*[[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
+* [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
 
 ## Videos of more Kivy Projects we found on YouTube
 
 * [[Kivy + mac book pro|http://www.youtube.com/watch?v=eAXHSerGZUA&hd=1]]
-* ~~[[Kivy Clock|http://www.youtube.com/watch?v=ytf-khueftg]]~~ _(video deleted)_
 * [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=0eBt0mtcZBo]]
 * [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vTvf1cEf_TE&hd=1]]
 * [[Alexander Taylor's Kivy Crash Courses|http://www.youtube.com/user/kivycrashcourse/videos]]
