@@ -1,12 +1,12 @@
-# Summary
+### Summary
 Everyone can mess things up even with simple installation or update. In version <code>1.8.0</code> there was a batch file for making things easier for beginners or regular users, but this file disappeared as the wheel came in. KivyInstaller is inspired by this <code>kivy.bat</code> file from old portable package with multiple extended functions:
 - install python2/python3 with kivy stable or master
 - update kivy stable, master or change version(stable<-->master)
 - uninstall kivy with python
 - all needed versions for debugging at one place
 
-###### This batch isn't for not compiling!
-Batch works with <code>pip</code> and builds from <code>.whl</code> files. KivyInstaller supports Windows 32bit and 64bit, you can easily download version you need. However, there's one catch. MSI Installers have a <code>Product code</code> for various reasons, for us it means you can install only one python with same build version x.x.B(the third number). Either change <code>Product code</code> in <code>.msi</code> file and run it again. Workaround seems to be using lower/higher build version, ie if you installed <code>2.7.11</code>, the another version would be <code>2.7.10</code> or <code>2.7.12</code>. You have to change build version in <code>kivy.bat</code>
+###### This batch isn't for compiling!
+Batch works with <code>pip</code> and builds from <code>.whl</code> files. KivyInstaller supports Windows 32bit and 64bit, you can easily download version you need. However, there's one catch. MSI Installers have a <code>Product code</code> for various reasons, for us it means you can install only one python with same build version x.x.B(the third number). Change <code>Product code</code> in <code>.msi</code> file and run it again. Workaround seems to be using lower/higher build version, ie if you installed <code>2.7.11</code>, the another version would be <code>2.7.10</code> or <code>2.7.12</code>. You have to change build version in <code>kivy.bat</code>
 <code>.msi</code> doesn't affect having python2 and python3 at the same time in separate folders.
 
 Defaults: python versions `2.7.11` `3.4.4`, kivy-master `1.9.2`. Change them freely inside batch file if you need.
