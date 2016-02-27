@@ -1,4 +1,4 @@
-# Batch installer for windows
+# Summary
 Everyone can mess things up even with simple installation or update. In version <code>1.8.0</code> there was a batch file for making things easier for beginners or regular users, but this file disappeared as the wheel came in. KivyInstaller is inspired by this <code>kivy.bat</code> file from old portable package with multiple extended functions:
 - install python2/python3 with kivy stable or master
 - update kivy stable, master or change version(stable<-->master)
