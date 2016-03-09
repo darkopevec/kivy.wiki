@@ -21,7 +21,7 @@ That's normally all that is required. If you have multiple Python interpreters, 
  1. File -> Settings -> Project -> Project Interpreter
  1. Click the settings symbol to the right of the project interpreter drop down and select the appropriate interpreter.
 
-That's it. If "invalid output format" will appear, you can safely ignore them.
+That's it. Enjoy Kivy.
 
 ## Setting up Kivy 1.8 with PyCharm 4 on OS/X
 1.  Open your project in PyCharm
