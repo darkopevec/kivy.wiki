@@ -19,7 +19,7 @@ Since Kivy now installs into your normal Python interpreter, installation on Win
 
 That's normally all that is required. If you have multiple Python interpreters, you may need to select the one that you installed Kivy into.
  1. File -> Settings -> Project -> Project Interpreter
- 1. Click the settings symbol to the right of the project interpreter drop down
+ 1. Click the settings symbol to the right of the project interpreter drop down and select the appropriate interpreter.
 
 That's it. If "invalid output format" will appear, you can safely ignore them.
 
