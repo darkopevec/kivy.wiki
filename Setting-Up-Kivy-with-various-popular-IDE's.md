@@ -6,15 +6,15 @@ If you have installed Kivy as you default Python interpreter, you can often just
 
 # List of Content
 
- * [Setting up Kivy with PyCharm 4 on Windows](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-with-pycharm-4-on-windows)
+ * [Setting up Kivy with PyCharm on Windows](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-with-pycharm-on-windows)
  * [Setting up Kivy 1.8 with PyCharm 4 on OS/X](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-18-with-pycharm-4-on-osx)
  * [Setting up Kivy 1.9.0 with PyCharm 4.5 EAP on OS X 10.10.3](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#setting-up-kivy-190-with-pycharm-45-eap-on-os-x-10103)
  * [KV Lang Auto-completion and Highlighting](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#kv-lang-auto-completion-and-highlighting)
  * [Other IDE's](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#other-ides)
 
-## Setting up Kivy with PyCharm 4 on Windows
- 1. Go to where you placed the [Kivy for Windows package](http://kivy.org/docs/installation/installation-windows.html).
- 1. Create a copy of kivy.bat named python.bat
+## Setting up Kivy with PyCharm on Windows
+ 1. Install Python (2.7 or =< 3.4)
+ 1. Install [Kivy for Windows](http://kivy.org/docs/installation/installation-windows.html).
  1. Open your project in PyCharm
  1. File -> Settings -> Project -> Project Interpreter
  1. Click the settings symbol to the right of the project interpreter drop down
