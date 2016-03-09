@@ -13,7 +13,6 @@ If you have installed Kivy as you default Python interpreter, you can often just
  * [Other IDE's](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#other-ides)
 
 ## Setting up Kivy with PyCharm on Windows
- 1. Install Python (2.7 or =< 3.4)
  1. Install [Kivy for Windows](http://kivy.org/docs/installation/installation-windows.html).
  1. Open your project in PyCharm
  1. File -> Settings -> Project -> Project Interpreter
