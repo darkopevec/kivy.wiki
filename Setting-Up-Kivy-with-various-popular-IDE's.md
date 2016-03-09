@@ -13,15 +13,15 @@ If you have installed Kivy as you default Python interpreter, you can often just
  * [Other IDE's](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#other-ides)
 
 ## Setting up Kivy with PyCharm on Windows
+Since Kivy now installs into your normal Python interpreter, installation on Window is really straightforward.
  1. Install [Kivy for Windows](http://kivy.org/docs/installation/installation-windows.html).
  1. Open your project in PyCharm
+
+That's normally all that is required. If you have multiple Python interpreters, you may need to select the one that you installed Kivy into.
  1. File -> Settings -> Project -> Project Interpreter
  1. Click the settings symbol to the right of the project interpreter drop down
- 1. Add local
- 1. Select the python.bat you created earlier
- 1. OK
 
-If "invalid output format" will appear, you can safely ignore it.
+That's it. If "invalid output format" will appear, you can safely ignore them.
 
 ## Setting up Kivy 1.8 with PyCharm 4 on OS/X
 1.  Open your project in PyCharm
