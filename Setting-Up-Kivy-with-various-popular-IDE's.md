@@ -26,7 +26,7 @@ That's it. Enjoy Kivy.
 ## Setting up Kivy with Pycharm on OSX
 
 We recommend installing and using [homebrew](http://brew.sh) to installation Kivy. This is done using the Terminal on your Mac. The instructions here should be typed or pasted into an open terminal. Please note that some of these lines are long and should be copied and pasted in one go, even though the page here might show them word-wrapped.
-For installation methods other than using brew and pip, see the instructions on appropriate websites.
+For installation methods other than using brew and pip, please see the instructions on the appropriate websites.
 
  1. Install Homebrew
 
