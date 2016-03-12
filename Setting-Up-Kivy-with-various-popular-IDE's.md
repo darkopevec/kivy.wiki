@@ -33,7 +33,8 @@ For installation methods other than using brew and pip, please see the instructi
  1. Install Kivy
 
   `brew install hg sdl sdl2`  
-  `pip3 install --upgrade pip pip3 install cython`  
+  `pip3 install --upgrade pip`  
+  `pip3 install cython`  
   `pip3 install hg+http://bitbucket.org/pygame/pygame`  
   `pip3 install kivy`  
 
