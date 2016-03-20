@@ -64,7 +64,7 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
 ## Launcher
 
 1. Get a fresh python-for-android
-1. `./distribute.sh -m "sqlite3 openssl pyopenssl lxml audiostream cymunk ffmpeg pil pyjnius twisted kivy==1.9.1 plyer docutils pygments"`
+1. `./distribute.sh -m "sqlite3 openssl pyopenssl lxml audiostream cymunk ffmpeg pil pyjnius twisted kivy==1.9.1 plyer docutils pygments numpy"`
 1. `cd dist/default`
 1. Create a `kivylauncher-manifestextra.xml` containing:
 ```
@@ -75,8 +75,8 @@ Before doing any tagging, a pre-packaging is required. Ie, do the packaging at l
     <uses-feature android:name="android.hardware.microphone" android:required="false"/> 
     <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
 ```
-1. `./build.py --package org.kivy.pygame --name "Kivy Launcher" --version 1.9.1.0 --launcher --icon templates/launcher-icon.png --presplash templates/launcher-presplash.jpg --sdk 19 --minsdk 8 --permission INTERNET --permission BLUETOOTH --permission ACCESS_COARSE_LOCATION --permission ACCESS_FINE_LOCATION --permission RECORD_AUDIO --permission VIBRATE --manifest-extra kivylauncher-manifestextra.xml release`
-1. Sign the `bin/KivyLauncher-1.9.1.0-release.apk` (tito only: `marketrelease bin/KivyLauncher-1.9.1.0`)
+1. `./build.py --package org.kivy.pygame --name "Kivy Launcher" --version 1.9.1.1 --launcher --icon templates/launcher-icon.png --presplash templates/launcher-presplash.jpg --sdk 19 --minsdk 14 --permission INTERNET --permission BLUETOOTH --permission ACCESS_COARSE_LOCATION --permission ACCESS_FINE_LOCATION --permission RECORD_AUDIO --permission VIBRATE --manifest-extra kivylauncher-manifestextra.xml release`
+1. Sign the `bin/KivyLauncher-1.9.1.1-release.apk` (tito only: `marketrelease bin/KivyLauncher-1.9.1.0`)
 
 ## Syncing
 
