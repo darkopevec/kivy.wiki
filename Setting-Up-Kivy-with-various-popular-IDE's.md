@@ -30,13 +30,13 @@ For installation methods other than using brew and pip, please see the instructi
 
   `brew install python3`
 
- 1. Install Kivy
+ 1. Install Kivy (Merging with instructions from: https://kivy.org/docs/installation/installation-osx.html)
 
-  `brew install hg sdl sdl2`  
+  `brew install hg sdl sdl2 sdl2_image sdl2_ttf sdl2_mixer gstreamer`  
   `pip3 install --upgrade pip`  
   `pip3 install cython`  
   `pip3 install hg+http://bitbucket.org/pygame/pygame`  
-  `pip3 install kivy`  
+  `USE_OSX_FRAMEWORKS=0 pip3 install kivy`  
 
 PyCharm should pick up your default Python interpreter, which now (hopefully) has Kivy installed in it as a module.  
 You can check what modules you have installed in the settings: File -> Settings -> Project -> Project Interpreter
