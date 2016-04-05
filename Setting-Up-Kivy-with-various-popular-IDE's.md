@@ -30,7 +30,7 @@ For installation methods other than using brew and pip, please see the instructi
 
   `brew install python3`
 
-or Python 2
+   or Python 2
 
   `brew install python`
 
