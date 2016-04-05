@@ -30,7 +30,11 @@ For installation methods other than using brew and pip, please see the instructi
 
   `brew install python3`
 
- 1. Install Kivy (Merging with instructions from: https://kivy.org/docs/installation/installation-osx.html)
+or Python 2
+
+  `brew install python`
+
+ 1. Install Kivy (Merging with instructions from: https://kivy.org/docs/installation/installation-osx.html). Note that if you are using Python 2, replace 'pip3' below with 'pip'.
 
   `brew install hg sdl sdl2 sdl2_image sdl2_ttf sdl2_mixer gstreamer`  
   `pip3 install --upgrade pip`  
