@@ -35,6 +35,7 @@
 
 ## Kivy Apps on Google Play
 
+* [[Heart-a-Tap|https://play.google.com/store/apps/details?id=org.test.taptapheart]]: simple tapping game
 * [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by TECHnHACK Production
 * [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]: a python version of the game 2048
 * [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]:  game that aims at enhancing the visual perception and processing of simple arithmetic concepts
