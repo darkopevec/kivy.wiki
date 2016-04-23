@@ -6,3 +6,5 @@ This is a draft of API breaks which were merged in master and planned to be rele
 [#4132](https://github.com/kivy/kivy/pull/4132) ButtonBehavior.MIN_STATE_TIME was removed
 
 [#4168](https://github.com/kivy/kivy/pull/4168) kivy.metrics.metrics was removed
+
+[#4211](https://github.com/kivy/kivy/pull/4211) TextInput.background_disabled_active was removed
