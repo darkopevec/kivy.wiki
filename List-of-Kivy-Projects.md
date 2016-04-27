@@ -78,6 +78,7 @@
 * [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]]: A clone of the "numbers" game. A Puzzle type game.
 * [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]]: Kognitivo is a personal brain trainer in your pocket! 
 * [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
+* [[Socialle|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]]
 * [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]]: A simple fun frog game for young kids
 * [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]]: A delightful game where you chase after spiders and zap them with your torch or stomp them.
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
