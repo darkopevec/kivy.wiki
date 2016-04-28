@@ -57,7 +57,7 @@ This section contains internal notes for the Kivy devs.
 
 This section lists hardware with known issues with kivy.
 
-* [[Windows Mobile (ARM)]]
+* [Windows Mobile (ARM)](https://github.com/kivy/kivy/wiki/Windows-RT)
 * [[Ubuntu Touch]]
 
 # Lastly
