@@ -1,12 +1,8 @@
 This is a draft of API breaks which were merged in master and planned to be released with Kivy 2.0.
 
 
-[#3891](https://github.com/kivy/kivy/pull/3891) ButtonBehavior.always_release defaults to False
-
-[#4132](https://github.com/kivy/kivy/pull/4132) ButtonBehavior.MIN_STATE_TIME was removed
-
-[#4168](https://github.com/kivy/kivy/pull/4168) kivy.metrics.metrics was removed
-
-[#4211](https://github.com/kivy/kivy/pull/4211) TextInput.background_disabled_active was removed
-
-[#4254](https://github.com/kivy/kivy/pull/4254) kivy.utils.platform is now a string and not a callable
+[#3891](https://github.com/kivy/kivy/pull/3891) ButtonBehavior.always_release defaults to False  
+[#4132](https://github.com/kivy/kivy/pull/4132) ButtonBehavior.MIN_STATE_TIME was removed  
+[#4168](https://github.com/kivy/kivy/pull/4168) kivy.metrics.metrics was removed  
+[#4211](https://github.com/kivy/kivy/pull/4211) TextInput.background_disabled_active was removed  
+[#4254](https://github.com/kivy/kivy/pull/4254) kivy.utils.platform is now a string and not a callable  
