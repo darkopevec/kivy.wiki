@@ -95,6 +95,7 @@
 * [[Roots|https://play.google.com/store/apps/details?id=fr.univlille3.roots]]: Re-discover hidden content of old book under glass (Exhibition application using image recognition/moodstocks). 
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
+* [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]}
 
 ## Kivy Apps in the Apple App Store
 
