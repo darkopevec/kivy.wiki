@@ -58,5 +58,5 @@ class DataView(BoxLayout):
 ```
 
 
-##Coments
+##Comments
 add your comments here...
