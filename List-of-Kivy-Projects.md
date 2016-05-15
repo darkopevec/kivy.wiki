@@ -106,6 +106,7 @@
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
+* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple to use budgeting tool.
 
 ## More Software Created Using Kivy
 
