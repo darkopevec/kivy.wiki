@@ -96,7 +96,8 @@
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
-* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple to use budgeting tool.
+* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple-to-use budgeting tool.
+
 ## Kivy Apps in the Apple App Store
 
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
