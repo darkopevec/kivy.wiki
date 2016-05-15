@@ -96,7 +96,7 @@
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
-
+* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple to use budgeting tool.
 ## Kivy Apps in the Apple App Store
 
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
@@ -106,7 +106,7 @@
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
-* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple to use budgeting tool.
+
 
 ## More Software Created Using Kivy
 
