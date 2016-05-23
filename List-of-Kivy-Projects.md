@@ -97,6 +97,7 @@
 * [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
 * [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple-to-use budgeting tool.
+* [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 
 ## Kivy Apps in the Apple App Store
 
