@@ -69,37 +69,55 @@ Note, for testing purposes, it's important to schedule and unschedule callables 
     unschedule_by_event: 13.9372451116
     tick: 13.8185367376
 
+7. June 16 The most recent attempt in PR https://github.com/kivy/kivy/pull/4412 is to use a doubly liked list which ensures determinism of the callbacks in the order they were scheduled. It also fully protects against multi-threading.
+
+   The benchmarks for master was::
+
+    schedule_once: 3.04238663305
+    trigger:  5.99657834953
+    unschedule_by_callback: 0.28418420994
+    unschedule_by_event: 7.20933188983
+    tick: 7.33034039193
+
+   For the PR it's::
+
+    schedule_once: 2.14062707372
+    trigger:  4.78726804852
+    unschedule_by_callback: 48.8890041079
+    unschedule_by_event: 6.2745237454
+    tick: 7.08543473329
+
 Test code::
 
     from random import shuffle
     import timeit
     from kivy.clock import Clock
     count = 10000
-    
+
     funcs = [None, ] * count
     for i in range(count):
         funcs[i] = f = lambda dt: None
         f.__name__ += str(i / 50)
     shuffle(funcs)
-    
-    
+
+
     def clear_events():
         Clock._root_event = None
         Clock._last_event = None
         Clock._events = [[] for i in range(256)]
-    
-    
+
+
     def test_schedule():
         schedule = Clock.schedule_once
-        Clock._events = clear_events()
+        clear_events()
         shuffle(funcs)
         for f in funcs:
             schedule(f)
-    
-    
+
+
     def test_trigger():
         schedule = Clock.create_trigger
-        Clock._events = clear_events()
+        clear_events()
         events = [None, ] * count
         f = funcs
         shuffle(f)
@@ -107,12 +125,12 @@ Test code::
             events[i] = schedule(f[i])
         for event in events:
             event()
-    
-    
+
+
     def test_unschedule_by_callback():
         schedule = Clock.create_trigger
         unschedule = Clock.unschedule
-        Clock._events = clear_events()
+        clear_events()
         events = [None, ] * count
         f = funcs
         for i in range(count):
@@ -122,12 +140,12 @@ Test code::
         shuffle(f)
         for callback in f:
             unschedule(callback)
-    
-    
+
+
     def test_unschedule_by_event():
         schedule = Clock.create_trigger
         unschedule = Clock.unschedule
-        Clock._events = clear_events()
+        clear_events()
         events = [None, ] * count
         f = funcs
         for i in range(count):
@@ -137,25 +155,25 @@ Test code::
         shuffle(events)
         for event in events:
             unschedule(event)
-    
-    
+
+
     def test_tick():
         schedule = Clock.schedule_once
-        Clock._events = clear_events()
+        clear_events()
         for f in funcs:
             schedule(f)
         Clock.tick()
-    
-    t0 = timeit.Timer(test_schedule).repeat(1, 10)[0]
+
+    t0 = timeit.Timer(test_schedule).repeat(1, 100)[0]
     print 'schedule_once:', t0
-    t1 = timeit.Timer(test_trigger).repeat(1, 10)[0]
+    t1 = timeit.Timer(test_trigger).repeat(1, 100)[0]
     print 'trigger: ',  t1
     t2 = timeit.Timer(test_unschedule_by_callback).repeat(1, 1)[0]
     print 'unschedule_by_callback: {}'.format(t2)
-    t3 = timeit.Timer(test_unschedule_by_event).repeat(1, 10)[0]
+    t3 = timeit.Timer(test_unschedule_by_event).repeat(1, 100)[0]
     print 'unschedule_by_event: {}'.format(t3)
-    
+
     for i in range(10):
         Clock.tick()
-    t4 = timeit.Timer(test_tick).repeat(1, 10)[0]
+    t4 = timeit.Timer(test_tick).repeat(1, 100)[0]
     print 'tick: {}'.format(t4)
