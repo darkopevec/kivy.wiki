@@ -73,13 +73,8 @@ Test code::
 
     from random import shuffle
     import timeit
-    
-    
-    events_cls = lambda: [[] for i in range(256)]
-    
     from kivy.clock import Clock
     count = 10000
-    
     
     funcs = [None, ] * count
     for i in range(count):
@@ -88,9 +83,15 @@ Test code::
     shuffle(funcs)
     
     
+    def clear_events():
+        Clock._root_event = None
+        Clock._last_event = None
+        Clock._events = [[] for i in range(256)]
+    
+    
     def test_schedule():
         schedule = Clock.schedule_once
-        Clock._events = events_cls()
+        Clock._events = clear_events()
         shuffle(funcs)
         for f in funcs:
             schedule(f)
@@ -98,7 +99,7 @@ Test code::
     
     def test_trigger():
         schedule = Clock.create_trigger
-        Clock._events = events_cls()
+        Clock._events = clear_events()
         events = [None, ] * count
         f = funcs
         shuffle(f)
@@ -111,7 +112,7 @@ Test code::
     def test_unschedule_by_callback():
         schedule = Clock.create_trigger
         unschedule = Clock.unschedule
-        Clock._events = events_cls()
+        Clock._events = clear_events()
         events = [None, ] * count
         f = funcs
         for i in range(count):
@@ -126,7 +127,7 @@ Test code::
     def test_unschedule_by_event():
         schedule = Clock.create_trigger
         unschedule = Clock.unschedule
-        Clock._events = events_cls()
+        Clock._events = clear_events()
         events = [None, ] * count
         f = funcs
         for i in range(count):
@@ -140,21 +141,21 @@ Test code::
     
     def test_tick():
         schedule = Clock.schedule_once
-        Clock._events = events_cls()
+        Clock._events = clear_events()
         for f in funcs:
             schedule(f)
         Clock.tick()
     
-    t0 = timeit.Timer(test_schedule).repeat(1, 100)[0]
+    t0 = timeit.Timer(test_schedule).repeat(1, 10)[0]
     print 'schedule_once:', t0
-    t1 = timeit.Timer(test_trigger).repeat(1, 100)[0]
+    t1 = timeit.Timer(test_trigger).repeat(1, 10)[0]
     print 'trigger: ',  t1
     t2 = timeit.Timer(test_unschedule_by_callback).repeat(1, 1)[0]
     print 'unschedule_by_callback: {}'.format(t2)
-    t3 = timeit.Timer(test_unschedule_by_event).repeat(1, 100)[0]
+    t3 = timeit.Timer(test_unschedule_by_event).repeat(1, 10)[0]
     print 'unschedule_by_event: {}'.format(t3)
     
     for i in range(10):
         Clock.tick()
-    t4 = timeit.Timer(test_tick).repeat(1, 100)[0]
+    t4 = timeit.Timer(test_tick).repeat(1, 10)[0]
     print 'tick: {}'.format(t4)
