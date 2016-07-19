@@ -9,6 +9,7 @@
 * [Kivy crash course](https://www.youtube.com/watch?v=F7UKmK9eQLY) by Alexander Taylor (inclement), a series of youtube video tutorials.
 * [Building a Math Tutor with kivy](https://www.youtube.com/playlist?list=PL3kg5TcOuFlqHsEtDKneH56oHypWdHXwj) By Daniel Gopar, mini kivy series on youtube
 * [Kivy Application Series](https://www.youtube.com/playlist?list=PLQVvvaa0QuDe_l6XiJ40yGTEqIKugAdTy) by sentdex, mini kivy series on youtube
+* [Turkish Kivy Book] (http://kivy-tr.readthedocs.io) by Mustafa Başer
 
 ## More Kivy Talks
 
