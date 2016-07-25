@@ -12,6 +12,7 @@
 
 ```
 $ cd ~
+$ mkdir keystores
 $ keytool -genkey -v -keystore ./keystores/<my-new-key>.keystore -alias <my-alias> -keyalg RSA -keysize 2048 -validity 10000
 $ cd ~/<my-project>
 $ source venv/bin/activate
