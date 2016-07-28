@@ -126,6 +126,7 @@
 * [[Liatris|http://liatris.org]]:  A robotic, open-source project that determines any object’s exact pose and identity using a touch screen and RFID reader. It's primarily programmed in ROS, Kivy and Python.
 * [[Kivy 3D GUI|https://github.com/kpiorno/kivy3dgui]]: A pure Kivy library to display and interact with Kivy widgets in a 3D mesh.
 * [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
+* [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
 
 ## Videos of more Kivy Projects we found on YouTube
 
