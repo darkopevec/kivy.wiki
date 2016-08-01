@@ -6,7 +6,7 @@
  * [Other IDE's](https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's#other-ides)
 
 ## Setting up Kivy with PyCharm on Windows
-As of 1.9.1, Kivy now installs into your normal Python interpreter, so installation on Window is really straightforward.
+As of 1.9.1, Kivy now installs into your normal Python interpreter, so installation on Windows is really straightforward.
  1. [Install Kivy for Windows according to these instructions](http://kivy.org/docs/installation/installation-windows.html).
  1. Create/open your project in PyCharm
 
