@@ -127,6 +127,7 @@
 * [[Kivy 3D GUI|https://github.com/kpiorno/kivy3dgui]]: A pure Kivy library to display and interact with Kivy widgets in a 3D mesh.
 * [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
 * [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
+* [[LinkArcheiver|https://github.com/Mohamad1994HD/LinkArchiever.git]]: Link Archeiver by Mohamad Al-hd
 
 ## Videos of more Kivy Projects we found on YouTube
 
