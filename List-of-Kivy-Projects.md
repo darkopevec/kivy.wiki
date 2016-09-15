@@ -43,6 +43,7 @@
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[BA Financial Calculator| https://play.google.com/store/apps/details?id=org.bacalfree.bacalfree]]
+* [[Barly - Find Beer You'll Love|https://play.google.com/store/apps/details?id=org.topbanana.barly]]
 * [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]: Game of inductive reasoning similar to Zendo
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]: A warhammer mathhammer app, which works out the odds of which unit will win when fighting
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
@@ -105,6 +106,7 @@
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
+* [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
