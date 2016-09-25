@@ -105,6 +105,8 @@
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
+* [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
+* [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
